@@ -1,0 +1,8 @@
+<svg class="naslovnica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" role="img" aria-label="Naslovnica: Metorion, {{BROJ}}, {{TEMA}}">
+<defs><clipPath id="nl"><path d="M0 0H{{GRANICA}}V1754H0z"/></clipPath><clipPath id="nd"><path d="M{{GRANICA}} 0H1240V1754H{{GRANICA}}z"/></clipPath></defs>
+<image href="/{{SLIKA}}" x="0" y="-106" width="1240" height="1860" preserveAspectRatio="xMidYMid slice"/>
+<text class="ime" clip-path="url(#nl)" x="66" y="1560" textLength="1108" fill="#fff">Metorion</text>
+<text class="ime" clip-path="url(#nd)" x="66" y="1560" textLength="1108" fill="#14315f">Metorion</text>
+<text class="broj" x="72" y="1652" fill="#fff">{{BROJ}}</text>
+<text class="potpis" x="1174" y="1654" text-anchor="end" fill="#14315f">{{TEMA}}</text>
+</svg>

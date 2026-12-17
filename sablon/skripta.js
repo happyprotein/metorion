@@ -80,3 +80,35 @@ document.querySelectorAll(".footnote-ref").forEach(a => a.addEventListener("clic
   document.querySelectorAll(".zove").forEach(z => z !== b && z.classList.remove("zove"));
   b.classList.toggle("zove");
 }));
+// 4. Noćno čitanje: uključuje čitalac, pamti se u njegovom pregledaču
+{
+  const d = document.getElementById("tema"), h = document.documentElement;
+  const osvjezi = () => d.setAttribute("aria-pressed", h.dataset.tema === "noc");
+  osvjezi();
+  d.addEventListener("click", () => {
+    if (h.dataset.tema) delete h.dataset.tema; else h.dataset.tema = "noc";
+    osvjezi();
+    try { localStorage.setItem("tema", h.dataset.tema || "dan"); } catch {}
+  });
+  addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(x => x.open = true));
+}
+// 5. Orijentacija u dugom radu: traka sa trenutnim poglavljem i napretkom
+{
+  const tekst = document.querySelector(".clanak .tekst"), gl = tekst ? [...tekst.querySelectorAll("h2[id]")] : [];
+  if (gl.length > 2) {
+    const t = document.createElement("div"), n = document.createElement("span"), p = document.createElement("i");
+    t.className = "traka lat"; t.setAttribute("aria-hidden", "true"); t.append(n, p); document.body.append(t);
+    const veze = [...document.querySelectorAll(".sadrzaj-rada a")];
+    let ceka = false;
+    const mjeri = () => {
+      ceka = false;
+      const r = tekst.getBoundingClientRect(), sad = gl.filter(g => g.getBoundingClientRect().top < 120).pop();
+      t.classList.toggle("vidi", !!sad && r.bottom > 80);
+      if (sad) n.textContent = sad.textContent;
+      p.style.scale = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))) + " 1";
+      veze.forEach(a => a.classList.toggle("ovdje", !!sad && a.hash === "#" + sad.id));
+    };
+    addEventListener("scroll", () => { if (!ceka) { ceka = true; requestAnimationFrame(mjeri); } }, {passive: true});
+    mjeri();
+  }
+}

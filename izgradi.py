@@ -6,7 +6,7 @@
 
 Potrebni su samo Python 3.9+ i Pandoc 3.
 """
-import html, json, re, shutil, subprocess, sys
+import html, json, re, shutil, subprocess, sys, textwrap
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -41,7 +41,7 @@ def ucitaj(putanja):
     meta_sablon = KORIJEN / "sablon" / "meta.txt"
     meta = json.loads(pandoc(putanja, "-f", "markdown", "-t", "plain", "--wrap=none",
                              f"--template={meta_sablon}", tekst=izvor))
-    opcije = ["-f", "markdown", "-t", "html5", "--wrap=none", "--shift-heading-level-by=1", "-M", "lang=hr"]
+    opcije = ["-f", "markdown", "-t", "html5", "--wrap=none", "-M", "lang=hr"]
     if meta.get("bibliography"):
         opcije += ["--citeproc", "-M", "link-citations=true", "-M", "reference-section-title=Literatura"]
     tijelo = pandoc(putanja, *opcije, tekst=izvor)
@@ -140,12 +140,19 @@ def clanak(m, url, broj=None):
     if objavljen and SA_PDF:
         d.append(f'<p><a class="dugme" href="/{url[:-5]}.pdf">Preuzmi <span class="lat">PDF</span></a></p>')
     d.append("</aside><div class='tekst'>")
+    dijelovi = re.findall(r'<h2[^>]*\sid="([^"]+)"[^>]*>(.*?)</h2>', m["tijelo"], re.S)
+    if len(dijelovi) > 2:
+        d.append('<nav class="sadrzaj-rada" aria-label="Sadržaj rada"><b>Sadržaj</b>' +
+                 "".join(f'<a href="#{i}">{re.sub("<[^>]+>", "", t)}</a>' for i, t in dijelovi) + "</nav>")
     for kljuc, natpis, rijeci, natpis2, jez in (("sazetak", "Sažetak", "kljucne-rijeci", "Ključne riječi", ""),
                                                ("abstract-en", "Abstract", "keywords-en", "Keywords", ' lang="en"')):
         if m.get(kljuc):
             kr = f"<p><b>{natpis2}:</b> {e(', '.join(m[rijeci]))}</p>" if m.get(rijeci) else ""
             nas = f"<p><b>{e(m['title-en'])}</b></p>" if jez and m.get("title-en") else ""
-            d.append(f'<section class="sazetak"{jez}><h2>{natpis}</h2>{nas}<p>{e(m[kljuc])}</p>{kr}</section>')
+            if jez:
+                d.append(f'<details class="sazetak"{jez}><summary>{natpis}</summary>{nas}<p>{e(m[kljuc])}</p>{kr}</details>')
+            else:
+                d.append(f'<section class="sazetak"><h2>{natpis}</h2><p>{e(m[kljuc])}</p>{kr}</section>')
     d.append(na_margini(m["tijelo"]))
     if objavljen:
         g = str(m["datum"])[:4]
@@ -171,6 +178,23 @@ def sadrzaj_broja(b):
         if st:
             d.append(f'<section class="rubrika"><h2>{natpis}</h2><ul class="spisak">{"".join(st)}</ul></section>')
     return "".join(d)
+
+
+def naslovnica(b):
+    """Naslovnica broja: ime, lice i tema, svaka riječ teme u svom redu."""
+    tema = str(b.get("tema") or "")
+    if b.get("slika"):
+        s = (SABLON / "naslovnica-slika.svg").read_text(encoding="utf-8")
+        for k, v in {"SLIKA": f'{b["url"].rsplit("/", 1)[0]}/{b["slika"]}', "GRANICA": b.get("granica") or 620,
+                     "BROJ": b["title"], "TEMA": tema}.items():
+            s = s.replace("{{" + k + "}}", e(v))
+        return s
+    redovi = re.split(r"(?<=,)\s+", tema) if "," in tema else textwrap.wrap(tema, 12)
+    vel = min(156, int(1060 / max(map(len, redovi), default=1)), int(480 / max(len(redovi), 1)))
+    dno = 1545 - (len(redovi) - 1) * vel
+    r = "".join(f'<text x="594" y="{dno + i * vel}" font-size="{vel}">{e(x)}</text>' for i, x in enumerate(redovi))
+    s = (SABLON / "naslovnica.svg").read_text(encoding="utf-8")
+    return s.replace("{{REDOVI}}", r).replace("{{BROJ}}", e(b["title"])).replace("{{TEMA}}", e(tema))
 
 
 def main():
@@ -200,8 +224,13 @@ def main():
         for f in folder.iterdir():  # slike uz tekstove
             if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".svg", ".webp"):
                 shutil.copy(f, IZLAZ / "brojevi" / folder.name / f.name)
-        stranica(b["url"], b["title"], f'<div class="proza"><h1>{e(b["title"])}</h1><p class="podnaslov">{e(b.get("tema"))}</p>'
-                 f'{b["tijelo"]}{sadrzaj_broja(b)}</div>', opis=b.get("tema", ""))
+        preuzmi = '<p><a href="naslovnica.png" download>Preuzmi naslovnicu</a></p>' if SA_PDF else ""
+        potpis = f'<p class="potpis-slike">{e(b["slika-opis"])}</p>' if b.get("slika-opis") else ""
+        (IZLAZ / "brojevi" / folder.name).mkdir(parents=True, exist_ok=True)
+        (IZLAZ / "brojevi" / folder.name / "naslovnica.html").write_text(
+            (SABLON / "naslovnica.html").read_text(encoding="utf-8").replace("{{SVG}}", naslovnica(b).replace('href="/brojevi/' + folder.name + "/", 'href="')), encoding="utf-8")
+        stranica(b["url"], b["title"], f'<div class="uz-naslovnicu"><div class="korice">{naslovnica(b)}{preuzmi}{potpis}</div><div><h1>{e(b["title"])}</h1>'
+                 f'<p class="podnaslov">{e(b.get("tema"))}</p>{b["tijelo"]}{sadrzaj_broja(b)}</div></div>', opis=b.get("tema", ""))
         brojevi.append(b)
 
     lista = "".join(f'<li><h3><a href="/{b["url"]}">{e(b["title"])}</a></h3><p>{e(b.get("tema"))}</p>'
@@ -219,7 +248,7 @@ def main():
     b = brojevi[0]
     p = (SABLON / "naslovna.html").read_text(encoding="utf-8")
     for k, v in {"PODNASLOV": e(CFG["podnaslov"]), "BROJ": e(b["title"]), "TEMA": e(b.get("tema")), "STANJE": e(b.get("stanje")),
-                 "ROK": e(CFG["rok_za_radove"]), "BROJ_URL": b["url"],
+                 "NASLOVNICA": naslovnica(b), "ROK": e(CFG["rok_za_radove"]), "BROJ_URL": b["url"],
                  "TEKSTOVI": "".join(stavka(t) for t in b["tekstovi"][:4])}.items():
         p = p.replace("{{" + k + "}}", v)
     stranica("index.html", CFG["naziv"], p, klasa="str-naslovna")
@@ -238,14 +267,19 @@ def main():
     (IZLAZ / "rss.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(CFG["naziv"])}</title>'
         f'<link>{A}/</link><description>{e(CFG["opis"])}</description>{rss}</channel></rss>', encoding="utf-8")
     urls = [h.relative_to(IZLAZ).as_posix() for h in sorted(IZLAZ.rglob("*.html"))
-            if h.name != "404.html" and 'content="noindex"' not in h.read_text(encoding="utf-8")]
+            if h.name not in ("404.html", "naslovnica.html") and 'content="noindex"' not in h.read_text(encoding="utf-8")]
     (IZLAZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{A}/{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
 
-    if SA_PDF and za_pdf:
+    if SA_PDF:
         chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser", "chrome") if shutil.which(c)), None)
         if not chrome:
             sys.exit("Za PDF je potreban Chrome ili Chromium.")
+        for b in brojevi:
+            h = (IZLAZ / b["url"]).with_name("naslovnica.html")
+            subprocess.run([chrome, "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--window-size=1240,1754",
+                            "--virtual-time-budget=15000", f"--screenshot={h.with_suffix('.png')}", h.as_uri()],
+                           check=True, capture_output=True, timeout=120)
         for t in za_pdf:
             h = IZLAZ / t["url"]
             subprocess.run([chrome, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",

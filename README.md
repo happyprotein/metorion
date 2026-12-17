@@ -31,6 +31,8 @@ Grčki, latinski i strane riječi koje ne treba prebacivati u ćirilicu označi 
 
 Napravi folder `sadrzaj/brojevi/2028-2/` sa fajlom `broj.md` (kopiraj postojeći). Najnoviji broj se sam pojavljuje na naslovnoj.
 
+Naslovnica se pravi sama iz naslova i teme. Ako želiš sliku, stavi je u folder broja i u `broj.md` upiši `slika: ime.jpg` (uspravna, najmanje 1240 x 1860) i `granica:`, mjesto gdje ime prelazi iz bijele u plavu, od 0 do 1240.
+
 ## DOI
 
 Na zenodo.org otpremi PDF rada (Resource type: Journal article), uzmi DOI i upiši ga u polje `doi` u zaglavlju teksta. DOI se može rezervisati i prije objave.
