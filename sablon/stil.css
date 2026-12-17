@@ -28,11 +28,17 @@ img{max-width:100%;height:auto}
 .sloj{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 .lijevo{background:var(--azurit);color:#fff}
 .desno{background:var(--malter);color:var(--veza);clip-path:inset(0 0 0 var(--g))}
-.rijec{display:flex;font:700 clamp(58px,min(17vw,33vh),272px)/1 var(--tekst);margin-top:-.5em;user-select:none}
+.rijec{display:flex;font:700 clamp(58px,min(17vw,33vh),272px)/1 var(--tekst);margin-top:-.12em;user-select:none}
 .rijec span{display:grid;justify-items:center}
 .rijec i{grid-area:1/1;font-style:normal}.rijec i[hidden]{display:block;visibility:hidden}
-.sloj p{position:absolute;bottom:clamp(20px,3.4vw,48px);margin:0;font-size:clamp(17px,1.8vw,26px);line-height:1.3;width:min(40vw,17em)}
-.lijevo p{left:var(--rub)}.desno p{right:var(--rub)}
+.rijec{translate:var(--pomak,0) 0}
+.sloj p{position:absolute;top:clamp(16px,2.2vw,32px);margin:0;font-size:clamp(16px,1.35vw,20px);line-height:1.3;width:min(40vw,19em)}
+.lijevo p{left:var(--rub)}.desno p{right:var(--rub);text-align:right}
+/* Četiri discipline: dvije s jedne, dvije s druge strane granice */
+.cetiri{position:absolute;inset:auto 0 clamp(20px,3vw,44px);display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0;list-style:none;text-align:center;text-transform:uppercase;font:700 clamp(14px,1.6vw,25px)/1.2 var(--sluzba);letter-spacing:.07em}
+.cetiri-red,.krst h3,.naslovnica .sitno{text-transform:uppercase;letter-spacing:.07em}
+.izvornik{font-size:clamp(34px,5vw,72px);line-height:1.12;font-weight:700;color:var(--veza);margin:0 0 .35em;text-wrap:balance}
+.jezik{font:500 17px/1 var(--sluzba);color:var(--tinta);padding:14px 0}
 .medja{position:absolute;top:0;bottom:0;left:var(--g);width:4px;margin-left:-2px;background:var(--cinober)}
 .medja button{position:absolute;left:50%;top:72%;translate:-50% -50%;width:48px;height:48px;border-radius:50%;border:0;background:var(--cinober);color:#fff;cursor:ew-resize;padding:11px;touch-action:none}
 .medja svg{display:block}
@@ -45,13 +51,13 @@ img{max-width:100%;height:auto}
 .poziv .dugme{background:#fff;color:var(--dubok)}.poziv .dugme:hover{background:var(--cinober);color:#fff}
 
 .pitanje{padding:clamp(56px,8vw,120px) var(--rub)}
-.pitanje>h2{font-size:clamp(30px,4.2vw,58px);font-weight:500;max-width:19em}
+.pitanje>h2{font-size:clamp(25px,3vw,42px);font-weight:500;font-style:italic;max-width:19em}
 .izvor{color:var(--siva);margin:1em 0 3em;font-size:20px}
 .krst{display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(var(--cinober),var(--cinober)) center/2px 100% no-repeat,linear-gradient(var(--cinober),var(--cinober)) center/100% 2px no-repeat}
 .krst>div{padding:clamp(20px,3.4vw,48px)}
 .krst>div:nth-child(odd){padding-left:0}.krst>div:nth-child(even){padding-right:0}
 .krst>div:nth-child(-n+2){padding-top:0}.krst>div:nth-child(n+3){padding-bottom:0}
-.krst h3{font-size:30px;margin-bottom:.4em;color:var(--veza)}.krst p{max-width:32em;margin:0}
+.krst h3{font:700 22px/1.2 var(--sluzba);margin-bottom:.4em;color:var(--veza)}.krst p{max-width:32em;margin:0}
 .krst{grid-auto-rows:1fr}
 
 .novo{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:24px 64px;background:var(--malter);padding:clamp(48px,6vw,88px) var(--rub)}
@@ -119,6 +125,7 @@ th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1p
 pre{overflow-x:auto;background:var(--malter);padding:16px;font-size:15px;line-height:1.5;hyphens:none}code{font-size:.85em}pre code{font-size:1em}
 .citiranje{background:var(--malter);padding:20px 24px;margin-top:48px;font-size:17px;overflow-wrap:anywhere}.citiranje h2{margin:0 0 .4em;font-size:21px}.citiranje p{margin:0}
 
+.vrh .znak img{flex:none}
 .stampa{display:none}
 .dno{display:grid;grid-template-columns:1.2fr 1.6fr 1fr;gap:24px 48px;background:var(--dubok);color:#fff;padding:48px var(--rub);font:400 17px/1.5 var(--sluzba)}
 .dno p{margin:0}.dno a{color:#fff}.dno .znak{font:800 32px/1.2 var(--tekst)}
@@ -133,9 +140,9 @@ pre{overflow-x:auto;background:var(--malter);padding:16px;font-size:15px;line-he
 .podaci{background:var(--malter);border-top:4px solid var(--cinober);padding:20px var(--rub) 12px}.podaci dl{display:flex;flex-wrap:wrap;gap:0 32px}
 .tekst{max-width:703px;margin:auto;padding-inline:var(--rub);box-sizing:content-box}}
 @media(max-width:600px){
-body{font-size:18px}.vrh{gap:2px 16px}.vrh .znak{flex:1}#pismo{order:1}.vrh nav{order:2;flex:0 0 100%;gap:0 20px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.vrh nav a{flex:none}
+body{font-size:18px}.vrh{gap:2px 8px}.vrh .znak{flex:1;font-size:22px;gap:8px}.vrh .znak img{width:32px;height:32px}.jezik,#pismo{font-size:15px}#pismo{padding:0 9px}#tema{margin:0 -8px}#pismo{order:1}.vrh nav{order:2;flex:0 0 100%;gap:0 20px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.vrh nav a{flex:none}
 .put{grid-template-columns:1fr}.put li{padding:10px 14px}.put li:nth-child(3){border-left:0;border-top:4px solid var(--cinober)}
-.prag{height:380px}.medja button{top:15%}.rijec{margin-top:-.2em}.sloj p{width:36vw;font-size:16px}
+.prag{height:380px}.prag .rijec{margin-top:-.3em}.medja button{top:68%}.sloj p{width:38vw;font-size:15px}.cetiri{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:auto auto;gap:8px 0;font-size:15px;letter-spacing:.04em}
 .krst{grid-template-columns:1fr;background:none}
 .krst>div,.krst>div:nth-child(n){padding:20px 0}.krst>div+div{border-top:2px solid var(--cinober)}
 table{font-size:15px}}

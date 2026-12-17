@@ -6,5 +6,5 @@
 <g transform="translate(-480 0) scale(1.3988)"><path d="M592 0C650 80 690 165 690 248C690 295 675 320 675 355C675 376 682 392 692 411L786 586C794 601 797 609 790 611C768 617 701 616 701 657C701 684 716 702 716 720C716 736 704 743 692 746C701 751 707 765 707 782C707 806 672 800 672 836C672 865 689 890 689 925C689 962 655 980 600 983C500 985 444 1040 444 1140C444 1180 448 1220 452 1254" fill="none" stroke="#c8321f" stroke-width="22" stroke-linejoin="round"/><path fill="#c8321f" d="M694 735L656 746L694 757z"/></g>
 <g fill="#1f4b8e"><text class="broj" x="1174" y="352" text-anchor="end">{{BROJ}}</text>
 <g class="tema">{{REDOVI}}</g></g>
-<g class="sitno" fill="#172033"><text x="600" y="1640">časopis za teologiju, psihologiju,</text><text x="600" y="1680">antropologiju i filozofiju</text></g>
+<g class="sitno" fill="#172033"><text x="600" y="1640">[[Teologija]]  [[Psihologija]]</text><text x="600" y="1682">[[Antropologija]]  [[Filozofija]]</text></g>
 </svg>

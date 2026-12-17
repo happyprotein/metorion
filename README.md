@@ -15,7 +15,7 @@ Ako folder `.github` nije otpremljen: **Add file → Create new file**, za ime u
 
 ## Podešavanja: `casopis.json`
 
-Email redakcije, ISSN, rok za radove, izdavač i adresa sajta. Dok je `email` prazan, na sajtu piše „adresa uskoro“. Rok na engleskoj stranici mijenja se u `sadrzaj/stranice/english.md`.
+Email redakcije, ISSN, rok za radove, izdavač i adresa sajta. Dok je `email` prazan, na sajtu piše „adresa uskoro“. Rok se na engleskom ispisuje sam.
 
 ## Novi tekst
 
@@ -27,9 +27,15 @@ Word u Markdown: `pandoc rad.docx -o rad.md`.
 
 Grčki, latinski i strane riječi koje ne treba prebacivati u ćirilicu označi ovako: `[ἕξις]{lang=grc}`, `[habitus]{lang=la}`, `[Bourdieu]{.lat}`.
 
+## Engleska verzija
+
+Sajt ima srpsku i englesku stranu (`/en/`). Engleski tekst stoji pored srpskog, sa istim imenom i nastavkom `.en.md`, npr. `poziv.md` i `poziv.en.md`. U engleskom fajlu upiši samo ono što se prevodi (naslov, podnaslov, tekst); autore, datum, literaturu i stanje nacrta sajt uzima iz srpskog. Rad bez engleskog fajla na engleskoj strani ima naslov iz polja `title-en` i vodi na srpski tekst.
+
+Kad mijenjaš srpsku stranicu, promijeni i englesku. Natpisi sajta (meni, dugmad, naslovna) prevode se u `sablon/engleski.json`.
+
 ## Novi broj
 
-Napravi folder `sadrzaj/brojevi/2028-2/` sa fajlom `broj.md` (kopiraj postojeći). Najnoviji broj se sam pojavljuje na naslovnoj.
+Napravi folder `sadrzaj/brojevi/2028-2/` sa fajlovima `broj.md` i `broj.en.md` (kopiraj postojeće). Najnoviji broj se sam pojavljuje na naslovnoj.
 
 Naslovnica se pravi sama iz naslova i teme. Ako želiš sliku, stavi je u folder broja i u `broj.md` upiši `slika: ime.jpg` (uspravna, najmanje 1240 x 1860) i `granica:`, mjesto gdje ime prelazi iz bijele u plavu, od 0 do 1240.
 

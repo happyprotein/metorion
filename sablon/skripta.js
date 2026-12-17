@@ -26,7 +26,8 @@
   let cir = false;
   try { cir = localStorage.getItem("pismo") === "cir"; } catch {}
   self.primijeniPismo = () => cir && postavi(true);
-  dugme.addEventListener("click", () => { cir = !cir; postavi(cir); try { localStorage.setItem("pismo", cir ? "cir" : "lat"); } catch {} });
+  if (!dugme) self.primijeniPismo = () => {};
+  else dugme.addEventListener("click", () => { cir = !cir; postavi(cir); try { localStorage.setItem("pismo", cir ? "cir" : "lat"); } catch {} });
 }
 // 2. Prag na naslovnoj: granica klizi između osam slova latiničnog i osam slova grčkog imena
 {
@@ -44,6 +45,11 @@
     }));
     const slova = [...prag.querySelectorAll(".lijevo .rijec span")];
     let k = 8;
+    const centriraj = () => { // granica između četvrtog i petog slova stoji tačno na sredini
+      prag.style.setProperty("--pomak", "0px");
+      const o = prag.getBoundingClientRect();
+      prag.style.setProperty("--pomak", o.width / 2 - (slova[4].getBoundingClientRect().left - o.left) + "px");
+    };
     const x = n => {
       const o = prag.getBoundingClientRect();
       if (n <= 0) return 26; if (n >= 8) return o.width - 26;
@@ -66,10 +72,10 @@
     drzac.addEventListener("pointermove", ev => { if (drzac.hasPointerCapture(ev.pointerId)) { const n = najblizi(ev.clientX); if (n !== k) idi(n); } });
     prag.addEventListener("click", ev => { if (!drzac.contains(ev.target)) idi(najblizi(ev.clientX)); });
     self.primijeniPismo();
-    const kreni = () => { idi(8, true); setTimeout(() => idi(4), 500); };
+    const kreni = () => { centriraj(); idi(8, true); setTimeout(() => idi(4), 500); };
     const spremno = document.fonts ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
     spremno.then(matchMedia("(prefers-reduced-motion:reduce)").matches ? () => idi(4, true) : kreni);
-    new ResizeObserver(() => idi(k, true)).observe(prag.querySelector(".rijec"));
+    new ResizeObserver(() => { centriraj(); idi(k, true); }).observe(prag.querySelector(".rijec"));
   } else self.primijeniPismo();
 }
 // 3. Klik na broj fusnote ističe bilješku na margini kad je ona vidljiva
