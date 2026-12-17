@@ -34,7 +34,3 @@ Grčki piši u [Unicode]{.lat} zapisu, sa akcentima i duhovima. Pri prvoj pojavi
 ## Podaci o ljudima
 
 Rad zasnovan na ispitanicima ili kliničkom materijalu mora navesti odobrenje etičkog odbora i pristanak učesnika. Prikaz slučaja mora biti izmijenjen tako da se osoba ne može prepoznati.
-
-## Vještačka inteligencija
-
-Navedi ako je alat vještačke inteligencije korišten za više od jezičke dorade. Alat ne može biti autor, a za svaki navod i izvor odgovara potpisani autor.

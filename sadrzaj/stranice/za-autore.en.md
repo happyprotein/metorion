@@ -36,7 +36,3 @@ Write Greek in Unicode, with accents and breathings. Give a translation at first
 ## Information about people
 
 Work based on participants or clinical material must state the approval of an ethics committee and the consent of participants. A case report must be altered so that the person cannot be recognised.
-
-## Artificial intelligence
-
-Say so if an artificial intelligence tool was used for more than language editing. A tool cannot be an author, and the signed author answers for every quotation and source.

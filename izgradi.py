@@ -74,6 +74,7 @@ def ucitaj(putanja, osnova=None):
     tijelo = pandoc(putanja, *opcije, tekst=izvor)
     # Pandoc naslov literature uvijek pravi kao h1
     meta["tijelo"] = re.sub(r'<h1([^>]*id="bibliography"[^>]*)>(.*?)</h1>', r"<h2\1>\2</h2>", tijelo)
+    meta["tijelo"] = meta["tijelo"].replace("bez dat.", "b. g.").replace("bez dat", "b. g.")
     meta["minuta"] = max(1, round(len(re.sub(r"<[^>]+>", " ", tijelo).split()) / 200))
     meta["izvor"] = putanja
     meta["nacrt"] = meta.get("nacrt") in (True, "true", "da")
