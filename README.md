@@ -1,4 +1,4 @@
-# Metorion
+# Methorion
 
 Časopis za teologiju, psihologiju, antropologiju i filozofiju.
 
@@ -37,7 +37,9 @@ Kad mijenjaš srpsku stranicu, promijeni i englesku. Natpisi sajta (meni, dugmad
 
 Napravi folder `sadrzaj/brojevi/2028-2/` sa fajlovima `broj.md` i `broj.en.md` (kopiraj postojeće). Najnoviji broj se sam pojavljuje na naslovnoj.
 
-Naslovnica se pravi sama iz naslova i teme. Ako želiš sliku, stavi je u folder broja i u `broj.md` upiši `slika: ime.jpg` (uspravna, najmanje 1240 x 1860) i `granica:`, mjesto gdje ime prelazi iz bijele u plavu, od 0 do 1240.
+Naslovnica se pravi sama iz naslova i teme. Ako želiš sliku, stavi je u folder broja i u `broj.md` upiši `slika: ime.jpg` (uspravna, najmanje 1240 x 1860) i `granica:`, mjesto gdje ime prelazi iz bijele u plavu, od 0 do 1240. Imena autora na naslovnici dodaješ u `broj.md`: `na-naslovnici: ["Ime Prezime", "Ime Prezime"]`, do osam. Ispod naslovnice stoji `citat` i `citat-izvor`.
+
+Ime časopisa piši `Methorion`; u ćirilici se samo pretvara u `Меторион`.
 
 ## DOI
 

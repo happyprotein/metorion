@@ -1,6 +1,6 @@
 ---
 title: "On the Border"
-podnaslov: "Why Metorion"
+podnaslov: "Why Methorion"
 autori:
   - ime: "Mladen Cimeša"
     ustanova: "editor"
@@ -16,6 +16,6 @@ The first is its subject. Today the human being is discussed separately by peopl
 
 The second reason is a way of working. A border is not a place where differences are erased. Whoever lives on a border has to know both languages, and know them well. So we are not looking for texts that dress psychology in a cassock, or for texts that reduce ascetic struggle to a technique for lowering stress. We are looking for texts in which one discipline exposes itself to the question of another, and in which specialists on both sides can recognise their own field.
 
-Metorion publishes peer-reviewed articles and essays, and keeps the two apart. An article goes through review and answers for every footnote. An essay may risk a thought that has not yet been proved, but it has to say so.
+Methorion publishes peer-reviewed articles and essays, and keeps the two apart. An article goes through review and answers for every footnote. An essay may risk a thought that has not yet been proved, but it has to say so.
 
 That is why the first issue begins where the four disciplines meet first: with the will. The apostle Paul put it in a single sentence that each of us understands without a commentary: “For the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Rom 7:19). We need a commentary all the same. More than one.

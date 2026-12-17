@@ -56,5 +56,7 @@
  "nacrt": "draft",
  "Literatura": "References",
  "adresa uskoro": "address coming soon",
- "na srpskom": "in Serbian"
+ "na srpskom": "in Serbian",
+ "„": "“",
+ "“": "”"
 }

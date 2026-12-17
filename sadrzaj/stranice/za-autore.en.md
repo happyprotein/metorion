@@ -1,6 +1,6 @@
 ---
 title: "Guidelines for authors"
-opis: "Length, format and citation of texts in Metorion."
+opis: "Length, format and citation of texts in Methorion."
 ---
 
 The quickest way to start is the [sample article](/ogledni-rad.html): it shows how each element looks when published.

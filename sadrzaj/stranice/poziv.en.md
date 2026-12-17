@@ -1,6 +1,6 @@
 ---
 title: "Will, Habit, Freedom"
-opis: "Call for papers for the first issue of Metorion."
+opis: "Call for papers for the first issue of Methorion."
 ---
 
 **Call for papers for the first issue. The deadline is {{rok}}**

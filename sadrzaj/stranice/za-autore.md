@@ -1,6 +1,6 @@
 ---
 title: "Uputstvo za autore"
-opis: "Obim, oprema i način citiranja radova u časopisu Metorion."
+opis: "Obim, oprema i način citiranja radova u časopisu Methorion."
 ---
 
 Najbrže je pogledati [ogledni rad](/ogledni-rad.html): on pokazuje kako svaki element izgleda kad se objavi.

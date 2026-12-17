@@ -1,6 +1,6 @@
 ---
 title: "Redakcija"
-opis: "Urednik i kontakt časopisa Metorion."
+opis: "Urednik i kontakt časopisa Methorion."
 ---
 
 ## Urednik

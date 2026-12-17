@@ -1,26 +1,53 @@
 ---
 title: "O časopisu"
-opis: "Šta je Metorion, šta objavljuje i pod kojim uslovima."
+opis: "Methorion: predmet, naučni značaj, pristup i uslovi objavljivanja."
+bibliography: o-casopisu.bib
 ---
 
-Metorion je časopis za teologiju, psihologiju, antropologiju i filozofiju. Objavljuje tekstove u kojima se te discipline sreću nad istim pitanjem: šta je čovjek, kako se mijenja i šta ga liječi.
+Methorion je recenzirani časopis otvorenog pristupa za teologiju, psihologiju, antropologiju i filozofiju. Njegov predmet je čovjek: kako se oblikuje, zbog čega se lomi i na koji način se mijenja i iscjeljuje. Časopis okuplja istraživače koji to pitanje proučavaju različitim metodama i omogućava im da svoje nalaze provjere u susretu sa drugim disciplinama.
 
-Ime dolazi od grčke riječi [μεθόριον]{lang=grc}, granica ili pogranični prostor. Crkveni oci su njome opisivali čovjeka, koji stoji između vidljivog i nevidljivog svijeta.
+## Ime i polazište
+
+Grčka riječ [μεθόριον]{lang=grc} označava granicu, pogranični prostor. U patristici ona postaje antropološki pojam. Nemezije Emeski smješta čovjeka na granicu umnog i čulnog svijeta [@nemesius1987], a istraživanja o svetom Grigoriju Niskom pokazuju da kod njega granica opisuje i položaj duše i njenu slobodu da se odredi [@danielou1961]. Sveti Maksim Ispovjednik u čovjeku vidi posrednika, pozvanog da sjedini ono što je u stvorenom svijetu razdijeljeno [@thunberg1995].
+
+Iz tog nasljeđa časopis preuzima i ime i metodološko načelo. Granica ne briše razliku među disciplinama. Ona je mjesto na kojem razlika postaje saznajno plodna.
+
+## Značaj časopisa
+
+Savremeno znanje o čovjeku veoma je razvijeno, ali i duboko podijeljeno. Psihologija ispituje procese i ponašanje, antropologija zajednicu i običaj, filozofija pojmove i njihovo opravdanje, a teologija smisao i krajnju svrhu ljudskog života. Svaka od njih razvila je svoj jezik, svoja mjerila dokaza i svoje časopise. Cijena te specijalizacije je to što isti fenomen, na primjer volja, patnja, navika ili zajednica, ostaje opisan više puta, a rijetko sagledan kao cjelina.
+
+Značaj Methoriona vidimo u četiri zadatka:
+
+1. **Povezivanje znanja.** Časopis otvara prostor za radove koji prelaze granice jedne discipline, a često teško nalaze mjesto u usko specijalizovanim časopisima.
+2. **Pojmovna jasnoća.** Pojmovi kao što su volja, ličnost, strast ili iscjeljenje imaju različito značenje u različitim tradicijama. Tražimo da se te razlike ispitaju, a ne da se prećute.
+3. **Patristička misao kao sagovornik.** Otačko nasljeđe proučavamo istorijski i filološki odgovorno, ali i kao izvor pitanja koja su važna za današnju psihologiju, antropologiju i filozofiju.
+4. **Regionalni i međunarodni dijalog.** Objavljivanjem na jezicima regiona i na engleskom, rezultate domaćih istraživača činimo dostupnim međunarodnoj javnosti, a međunarodne rasprave domaćim čitaocima.
+
+## Naučni pristup
+
+Methorion ne zastupa jednu školu. Od autora očekujemo da jasno navedu metod kojim rade i granice do kojih on seže. Teološki iskaz se ne može dokazati psihološkim mjerenjem, niti se empirijski nalaz može zamijeniti teološkim autoritetom. Interdisciplinarnost zato razumijemo kao strogost više, a ne kao slobodu od strogosti: rad mora biti uvjerljiv stručnjacima iz svake oblasti na koju se poziva.
+
+Posebno podstičemo:
+
+- teorijske i pojmovne radove o čovjeku, ličnosti, volji, tijelu i zajednici
+- istorijska i filološka istraživanja patrističkih i filozofskih izvora
+- empirijska istraživanja u psihologiji i antropologiji koja su otvorena za šira pitanja
+- radove koji neuronauku i kliničku praksu dovode u razgovor sa filozofijom i teologijom
 
 ## Šta objavljujemo
 
-**Recenzirane radove**, sa naučnim aparatom, sažetkom na dva jezika i dvostruko anonimnom recenzijom.
+**Recenzirani radovi** imaju puni naučni aparat i sažetak na dva jezika. Ocjenjuju ih dva recenzenta, po mogućnosti iz različitih disciplina, u dvostruko anonimnom postupku. Cijeli tok opisan je na stranici [Recenzija i etika](/etika.html).
 
-**Eseje, razgovore i prikaze knjiga**, koje čita i uređuje redakcija. Uz svaki tekst jasno piše kojoj vrsti pripada.
+**Eseji, razgovori i prikazi knjiga** čitaju se i uređuju u redakciji. Uz svaki tekst jasno je označena njegova vrsta, tako da čitalac uvijek zna šta je prošlo recenziju.
 
 ## Jezici i pismo
 
-Primamo tekstove na srpskom, bosanskom, hrvatskom, crnogorskom i engleskom. Sajt se može čitati latinicom ili ćirilicom. Grčki i drugi izvorni citati ostaju u svom pismu.
+Primamo tekstove na srpskom, bosanskom, hrvatskom, crnogorskom i engleskom. Sajt se može čitati na srpskom i engleskom, latinicom ili ćirilicom. Ime časopisa na latinici se piše [Methorion]{.lat}, a na ćirilici [Меторион]{.lat}. Grčki i drugi izvorni navodi ostaju u svom pismu.
 
 ## Otvoren pristup
 
-Svi tekstovi su besplatni za čitanje, bez prijave. Autori ne plaćaju ni prijavu ni objavljivanje. Autorska prava ostaju autorima, a tekstovi izlaze pod licencom [CC BY 4.0]{.lat}: svako ih smije dijeliti i prevoditi ako navede autora i izvor.
+Znanje o čovjeku treba da bude dostupno svakome koga se tiče. Svi tekstovi su zato besplatni za čitanje, bez prijave, a autori ne plaćaju ni prijavu ni objavljivanje. Autorska prava ostaju autorima. Tekstovi izlaze pod licencom [CC BY 4.0]{.lat}, koja dozvoljava dijeljenje i prevođenje uz navođenje autora i izvora.
 
 ## Izlaženje
 
-Jedan broj godišnje. Izdavač je {{izdavac}}.
+Časopis izlazi jednom godišnje, u tematskim brojevima. Izdavač je {{izdavac}}.

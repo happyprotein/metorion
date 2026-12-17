@@ -1,9 +1,9 @@
 ---
 title: "Volja, navika, sloboda"
-opis: "Poziv za radove za prvi broj časopisa Metorion."
+opis: "Poziv za radove za prvi broj časopisa Methorion."
 ---
 
-**Poziv za radove za prvi broj. Rok je {{rok}}**
+**Poziv za radove za prvi broj. Tekstove primamo do {{rok}}**
 
 Čovjek odluči, pa ne učini. Ili učini ono što je odlučio da neće. O tom raskoraku psihologija govori kao o navici i samoregulaciji, antropologija kao o onome što je zajednica upisala u tijelo, filozofija kao o slabosti volje, a asketska teologija kao o bolesti koja se liječi podvigom i blagodaću.
 

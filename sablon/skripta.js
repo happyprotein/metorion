@@ -4,7 +4,8 @@
   // riječi u kojima nj, lj i dž nisu jedno slovo
   const razdvoj = /(in|kon|an|van)(j)(?=ekci|unk|ekti|ug|ezi)|(na|po|i|o)(d)(ž)(?=iv|et|al|up|vak)/gi;
   const slovo = c => par[c] || (par[c.toLowerCase()] ? par[c.toLowerCase()].toUpperCase() : c);
-  const uCir = s => s
+  const uCir = s => s.trim() === "th" ? s.replace("th", "т") : s
+    .replace(/Methorion/g, "Metorion") // ime: Methorion na latinici, Меторион na ćirilici
     .replace(razdvoj, m => m.replace(/j/gi, x => x + "\u2060").replace(/d(?=ž)/gi, "$&\u2060").replace(/n(?=j)/gi, "$&\u2060"))
     .replace(/dž/g, "џ").replace(/D[žŽ]/g, "Џ").replace(/lj/g, "љ").replace(/L[jJ]/g, "Љ").replace(/nj/g, "њ").replace(/N[jJ]/g, "Њ")
     .replace(/(?<!\p{L})([IVX]{2,}|[VX])(?!\p{L})|[A-Za-zČčĆćŽžŠšĐđ]/gu, (m, rimski) => rimski ? m : slovo(m))
@@ -33,7 +34,7 @@
 {
   const prag = document.querySelector(".prag");
   if (prag) {
-    const lat = [..."Metorion"], grc = [..."μεθόριον"], drzac = prag.querySelector(".medja button");
+    const lat = ["M", "e", "th", "o", "r", "i", "o", "n"], grc = [..."μεθόριον"], drzac = prag.querySelector(".medja button");
     prag.querySelectorAll(".rijec").forEach((r, sloj) => lat.forEach((l, i) => {
       const s = document.createElement("span");
       [l, grc[i]].forEach((z, k) => {

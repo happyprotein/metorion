@@ -1,8 +1,10 @@
-<svg class="naslovnica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" role="img" aria-label="Naslovnica: Metorion, {{BROJ}}, {{TEMA}}">
+<svg class="naslovnica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" role="img" aria-label="Naslovnica: Methorion, {{BROJ}}, {{TEMA}}">
 <defs><clipPath id="nl"><path d="M0 0H{{GRANICA}}V1754H0z"/></clipPath><clipPath id="nd"><path d="M{{GRANICA}} 0H1240V1754H{{GRANICA}}z"/></clipPath></defs>
 <image href="/{{SLIKA}}" x="0" y="-106" width="1240" height="1860" preserveAspectRatio="xMidYMid slice"/>
-<text class="ime" clip-path="url(#nl)" x="66" y="1560" textLength="1108" fill="#fff">Metorion</text>
-<text class="ime" clip-path="url(#nd)" x="66" y="1560" textLength="1108" fill="#14315f">Metorion</text>
+<g transform="translate({{LIJEVO}} 12)"><path fill="#fff" d="M146 257H351L615 761V940H574L281 410V808C281 890 320 920 398 925V940H114V925C195 918 232 885 232 800V385C232 310 205 277 146 272Z" transform="scale(.224)"/></g><g transform="translate({{DESNO}} 12)"><path fill="#e9eeea" d="M1108 257H904L640 770V905L896 410V808C896 880 855 920 791 925V940H1140V925C1060 918 1025 885 1025 808V372C1025 305 1055 274 1108 272Z" transform="scale(.224)"/></g>
+<g class="imena" fill="#14315f">{{IMENA}}</g>
+<text class="ime" clip-path="url(#nl)" x="66" y="1560" textLength="1108" fill="#fff">Methorion</text>
+<text class="ime" clip-path="url(#nd)" x="66" y="1560" textLength="1108" fill="#14315f">Methorion</text>
 <text class="broj" x="72" y="1652" fill="#fff">{{BROJ}}</text>
 <text class="potpis" x="1174" y="1654" text-anchor="end" fill="#14315f">{{TEMA}}</text>
 </svg>

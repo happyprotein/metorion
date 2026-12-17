@@ -1,6 +1,6 @@
 ---
 title: "Editors"
-opis: "The editor and contact details of Metorion."
+opis: "The editor and contact details of Methorion."
 ---
 
 ## Editor

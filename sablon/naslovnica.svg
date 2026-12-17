@@ -1,10 +1,12 @@
-<svg class="naslovnica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" role="img" aria-label="Naslovnica: Metorion, {{BROJ}}, {{TEMA}}">
+<svg class="naslovnica" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" role="img" aria-label="Naslovnica: Methorion, {{BROJ}}, {{TEMA}}">
 <defs><clipPath id="lice"><path d="M592 0C650 80 690 165 690 248C690 295 675 320 675 355C675 376 682 392 692 411L786 586C794 601 797 609 790 611C768 617 701 616 701 657C701 684 716 702 716 720C716 736 704 743 692 746C701 751 707 765 707 782C707 806 672 800 672 836C672 865 689 890 689 925C689 962 655 980 600 983C500 985 444 1040 444 1140C444 1180 448 1220 452 1254H-900V0z" transform="translate(-480 0) scale(1.3988)"/></clipPath></defs>
 <path fill="#e9eeea" d="M0 0h1240v1754H0z"/>
-<text class="ime" x="66" y="262" textLength="1108" fill="#1f4b8e">Metorion</text>
-<g clip-path="url(#lice)"><path fill="#1f4b8e" d="M0 0h1240v1754H0z"/><text class="ime" x="66" y="262" textLength="1108" fill="#fff">Metorion</text></g>
+<text class="ime" x="66" y="262" textLength="1108" fill="#1f4b8e">Methorion</text>
+<g clip-path="url(#lice)"><path fill="#1f4b8e" d="M0 0h1240v1754H0z"/><text class="ime" x="66" y="262" textLength="1108" fill="#fff">Methorion</text></g>
 <g transform="translate(-480 0) scale(1.3988)"><path d="M592 0C650 80 690 165 690 248C690 295 675 320 675 355C675 376 682 392 692 411L786 586C794 601 797 609 790 611C768 617 701 616 701 657C701 684 716 702 716 720C716 736 704 743 692 746C701 751 707 765 707 782C707 806 672 800 672 836C672 865 689 890 689 925C689 962 655 980 600 983C500 985 444 1040 444 1140C444 1180 448 1220 452 1254" fill="none" stroke="#c8321f" stroke-width="22" stroke-linejoin="round"/><path fill="#c8321f" d="M694 735L656 746L694 757z"/></g>
 <g fill="#1f4b8e"><text class="broj" x="1174" y="352" text-anchor="end">{{BROJ}}</text>
 <g class="tema">{{REDOVI}}</g></g>
+<image href="/ikona.svg" x="460" y="1598" width="104" height="104"/>
+<g class="imena" fill="#14315f">{{IMENA}}</g>
 <g class="sitno" fill="#172033"><text x="600" y="1640">[[Teologija]]  [[Psihologija]]</text><text x="600" y="1682">[[Antropologija]]  [[Filozofija]]</text></g>
 </svg>

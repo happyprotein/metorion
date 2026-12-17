@@ -1,6 +1,6 @@
 ---
 title: "Na granici"
-podnaslov: "Zašto Metorion"
+podnaslov: "Zašto Methorion"
 tip: uvodnik
 redoslijed: 1
 nacrt: da
@@ -21,6 +21,6 @@ Prvi je njegov predmet. O čovjeku danas odvojeno govore ljudi koji se rijetko �
 
 Drugi razlog je način rada. Granica nije mjesto gdje se razlike brišu. Ko živi na granici, mora da zna oba jezika, i to dobro. Zato ovdje ne tražimo tekstove koji će psihologiju preobući u mantiju, niti one koji će podvig svesti na tehniku za smanjenje stresa. Tražimo tekstove u kojima se jedna disciplina izloži pitanju druge, i u kojima oba stručnjaka mogu da prepoznaju svoju oblast.
 
-Metorion objavljuje recenzirane radove i eseje, i te dvije vrste drži odvojeno. Rad prolazi recenziju i odgovara za svaku fusnotu. Esej smije da rizikuje misao koja još nije dokazana, ali mora da kaže da je takva.
+Methorion objavljuje recenzirane radove i eseje, i te dvije vrste drži odvojeno. Rad prolazi recenziju i odgovara za svaku fusnotu. Esej smije da rizikuje misao koja još nije dokazana, ali mora da kaže da je takva.
 
 Prvi broj zato počinje tamo gdje se sve četiri discipline najprije sretnu: kod volje. Apostol Pavle je to rekao jednom rečenicom, koju svako od nas razumije bez komentara: „Ne činim dobro koje hoću, nego zlo koje neću, ono činim“ (Rim 7,19). Komentar nam ipak treba. I to više njih.

@@ -34,7 +34,7 @@ def rok():
     m = re.fullmatch(r"(\d+)\.\s*(\w+)\s*(\d{4})\.?", CFG["rok_za_radove"])
     if J == "en" and m and m[2].lower() in MJESECI:
         return f"{m[1]} {MONTHS[MJESECI.index(m[2].lower())]} {m[3]}."
-    return CFG["rok_za_radove"]
+    return CFG["rok_za_radove"].replace(" ", "\u00a0")
 
 
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -42,7 +42,7 @@ RUBRIKE = {"uvodnik": "Uvodnik", "rad": "Recenzirani radovi", "esej": "Eseji",
            "razgovor": "Razgovori", "prikaz": "Prikazi knjiga"}
 VRSTA = {"uvodnik": "Uvodnik", "rad": "Recenzirani rad", "esej": "Esej",
          "razgovor": "Razgovor", "prikaz": "Prikaz knjige", "ogledni": "Ogledni rad"}
-MJESECI = "januar februar mart april maj jun jul avgust septembar oktobar novembar decembar".split()
+MJESECI = "januara februara marta aprila maja juna jula avgusta septembra oktobra novembra decembra".split()
 
 
 def pandoc(putanja, *opcije, tekst=None):
@@ -123,7 +123,7 @@ def stranica(url, naslov, tijelo, *, opis="", klasa="", glava="", drugi=None):
     s = natpisi(s)
     for k, v in {"DRUGI": veza, "HREFLANG": alt, "P": P[J],
                  "PISMO": "" if J == "en" else '<button id="pismo" class="lat" type="button" lang="sr-Cyrl">Ћирилица</button>',
-                 "NASLOV": e(pun), "OPIS": e(opis or (CFG["opis"] if J == "sr" else "Metorion is an open access journal of theology, psychology, anthropology and philosophy.")), "GLAVA": glava, "KLASA": klasa,
+                 "NASLOV": e(pun), "OPIS": e(opis or (CFG["opis"] if J == "sr" else "Methorion is an open access journal of theology, psychology, anthropology and philosophy.")), "GLAVA": glava, "KLASA": klasa,
                  "JEZIK": "en" if J == "en" else "sr-Latn", "TIJELO": tijelo, "PODNASLOV": e(t_(CFG["podnaslov"])),
                  "IZDAVAC": e(CFG["izdavac"]), "ISSN": nogica, "SAJT": e(CFG["adresa_sajta"]),
                  "KANONSKA": e(f"{CFG['adresa_sajta']}/{'' if url == 'index.html' else 'en/' if url == 'en/index.html' else url}")}.items():
@@ -152,7 +152,7 @@ def scholar(m, broj, url):
 def clanak(m, url, broj=None):
     tip = m.get("tip", "rad")
     objavljen = broj and not m["nacrt"]
-    d = ['<article class="clanak">', '<p class="stampa"><img src="/ikona.svg" alt=""> Metorion</p>', '<div class="polje-l"></div><div class="polje-d"></div><div class="linija"></div>', '<header class="zaglavlje">']
+    d = ['<article class="clanak">', '<p class="stampa"><img src="/ikona.svg" alt=""> Methorion</p>', '<div class="polje-l"></div><div class="polje-d"></div><div class="linija"></div>', '<header class="zaglavlje">']
     d.append(f'<h1>{e(m["title"])}</h1>')
     if m.get("podnaslov"):
         d.append(f'<p class="podnaslov">{e(m["podnaslov"])}</p>')
@@ -234,18 +234,22 @@ def sadrzaj_broja(b):
 def naslovnica(b):
     """Naslovnica broja: ime, lice i tema, svaka riječ teme u svom redu."""
     tema = str(b.get("tema") or "")
+    ljudi = b.get("na-naslovnici") or []
+    def imena_na(dno, gore=False):  # desno poravnat spisak, do osam imena
+        red = [(x if isinstance(x, str) else x["ime"]) for x in ljudi][:8]
+        return "".join(f'<text x="1174" y="{dno + i * 48 if gore else dno - (len(red) - 1 - i) * 48}" text-anchor="end">{e(x)}</text>' for i, x in enumerate(red))
     if b.get("slika"):
         s = (SABLON / "naslovnica-slika.svg").read_text(encoding="utf-8")
-        for k, v in {"SLIKA": f'{b["url"].rsplit("/", 1)[0].removeprefix("en/")}/{b["slika"]}', "GRANICA": b.get("granica") or 620,
+        for k, v in {"SLIKA": f'{b["url"].rsplit("/", 1)[0].removeprefix("en/")}/{b["slika"]}', "GRANICA": b.get("granica") or 620, "LIJEVO": (b.get("granica") and int(b["granica"]) or 620) - 146, "DESNO": (b.get("granica") and int(b["granica"]) or 620) - 134,
                      "BROJ": b["title"], "TEMA": tema}.items():
             s = s.replace("{{" + k + "}}", e(v))
-        return s
+        return s.replace("{{IMENA}}", imena_na(1335))
     redovi = re.split(r"(?<=,)\s+", tema) if "," in tema else textwrap.wrap(tema, 12)
     vel = min(156, int(1060 / max(map(len, redovi), default=1)), int(480 / max(len(redovi), 1)))
     dno = 1545 - (len(redovi) - 1) * vel
     r = "".join(f'<text x="594" y="{dno + i * vel}" font-size="{vel}">{e(x)}</text>' for i, x in enumerate(redovi))
     s = natpisi((SABLON / "naslovnica.svg").read_text(encoding="utf-8"))
-    return s.replace("{{REDOVI}}", r).replace("{{BROJ}}", e(b["title"])).replace("{{TEMA}}", e(tema))
+    return s.replace("{{REDOVI}}", r).replace("{{IMENA}}", imena_na(440, True)).replace("{{BROJ}}", e(b["title"])).replace("{{TEMA}}", e(tema))
 
 
 def par(putanja):
@@ -294,7 +298,8 @@ def gradi(za_pdf):
                 if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".svg", ".webp"):
                     shutil.copy(f, mjesto / f.name)
         preuzmi = f'<p><a href="naslovnica.png" download>{t_("Preuzmi naslovnicu")}</a></p>' if SA_PDF else ""
-        potpis = f'<p class="potpis-slike">{e(b["slika-opis"])}</p>' if b.get("slika-opis") else ""
+        potpis = (f'<blockquote class="uz-korice"><p>{t_("„")}{e(b["citat"])}{t_("“")}</p><cite>{e(b.get("citat-izvor"))}</cite></blockquote>'
+                  if b.get("citat") else "")
         gore = "../" * b["url"].count("/")
         (mjesto / "naslovnica.html").write_text((SABLON / "naslovnica.html").read_text(encoding="utf-8")
             .replace("{{SVG}}", naslovnica(b)).replace("../../stil.css", gore + "stil.css").replace('href="/', f'href="{gore}'), encoding="utf-8")
@@ -344,8 +349,8 @@ def main():
         svi += brojevi
     J = "sr"
     # stara adresa engleske stranice
-    (IZLAZ / "english.html").write_text('<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Metorion</title>'
-        '<meta http-equiv="refresh" content="0;url=en/index.html"><a href="en/index.html">Metorion in English</a>', encoding="utf-8")
+    (IZLAZ / "english.html").write_text('<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Methorion</title>'
+        '<meta http-equiv="refresh" content="0;url=en/index.html"><a href="en/index.html">Methorion in English</a>', encoding="utf-8")
     stranica("404.html", "Stranica nije nađena", '<div class="proza"><h1>Ove stranice nema</h1><p>Adresa je možda promijenjena. '
              f'Pogledaj <a href="{CFG["adresa_sajta"]}/brojevi/index.html">sve brojeve</a> ili se vrati na <a href="{CFG["adresa_sajta"]}/">naslovnu</a>.</p>'
              f'<p lang="en">This page does not exist. Go to the <a href="{CFG["adresa_sajta"]}/en/index.html">English home page</a>.</p></div>', drugi="en/index.html")
