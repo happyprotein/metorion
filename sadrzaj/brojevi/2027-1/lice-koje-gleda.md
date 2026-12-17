@@ -5,7 +5,7 @@ title-en: "The Face That Looks Back: From the Fayum Portrait to the Sinai Pantoc
 tip: esej
 redoslijed: 2
 datum: 2026-12-17
-https://doi.org/10.5281/zenodo.25344425
+link: https://doi.org/10.5281/zenodo.25344425
 autori:
   - ime: "Ljiljana Mirković"
     ustanova: "Pravoslavni bogoslovski fakultet „Sveti Vasilije Ostroški“, Foča"
