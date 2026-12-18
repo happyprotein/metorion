@@ -5,6 +5,7 @@ title-en: "God in Man: A Painter on the Figure, the Crucifixion and Empathy"
 tip: esej
 redoslijed: 3
 datum: 2026-12-18
+doi: "10.5281/zenodo.25392675"
 bibliography: bog-u-covjeku.bib
 autori:
   - ime: "Natalija Cimeša"
