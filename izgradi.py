@@ -153,7 +153,7 @@ def scholar(m, broj, url):
 def clanak(m, url, broj=None):
     tip = m.get("tip", "rad")
     objavljen = broj and not m["nacrt"]
-    d = ['<article class="clanak">', '<p class="stampa"><img src="/ikona.svg" alt=""> Methorion</p>', '<div class="polje-l"></div><div class="polje-d"></div><div class="linija"></div>', '<header class="zaglavlje">']
+    d = ['<article class="clanak">', '<p class="stampa"><img src="/znak.svg" alt="" height="28"> Methorion</p>', '<div class="polje-l"></div><div class="polje-d"></div><div class="linija"></div>', '<header class="zaglavlje">']
     d.append(f'<h1>{e(m["title"])}</h1>')
     if m.get("podnaslov"):
         d.append(f'<p class="podnaslov">{e(m["podnaslov"])}</p>')
@@ -241,7 +241,7 @@ def naslovnica(b):
         return "".join(f'<text x="1174" y="{dno + i * 48 if gore else dno - (len(red) - 1 - i) * 48}" text-anchor="end">{e(x)}</text>' for i, x in enumerate(red))
     if b.get("slika"):
         s = (SABLON / "naslovnica-slika.svg").read_text(encoding="utf-8")
-        for k, v in {"SLIKA": f'{b["url"].rsplit("/", 1)[0].removeprefix("en/")}/{b["slika"]}', "GRANICA": b.get("granica") or 620, "LIJEVO": (b.get("granica") and int(b["granica"]) or 620) - 146, "DESNO": (b.get("granica") and int(b["granica"]) or 620) - 134,
+        for k, v in {"SLIKA": f'{b["url"].rsplit("/", 1)[0].removeprefix("en/")}/{b["slika"]}', "GRANICA": b.get("granica") or 620, "LIJEVO": (b.get("granica") and int(b["granica"]) or 620) - 146, "DESNO": (b.get("granica") and int(b["granica"]) or 620) - 134, "ZNAK_X": round((b.get("granica") and int(b["granica"]) or 620) - 150.0),
                      "BROJ": b["title"], "TEMA": tema}.items():
             s = s.replace("{{" + k + "}}", e(v))
         return s.replace("{{IMENA}}", imena_na(1335))
@@ -339,7 +339,7 @@ def main():
     if IZLAZ.exists():
         shutil.rmtree(IZLAZ)
     IZLAZ.mkdir()
-    for f in ("stil.css", "skripta.js", "ikona.svg", "znak-lice.svg", "dijeljenje.png"):
+    for f in ("stil.css", "skripta.js", "ikona.svg", "znak.svg", "znak-lice.svg", "dijeljenje.png"):
         shutil.copy(SABLON / f, IZLAZ / f)
     (IZLAZ / ".nojekyll").touch()
 

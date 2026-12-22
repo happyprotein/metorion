@@ -15,7 +15,7 @@ img{max-width:100%;height:auto}
 .preskoci{position:absolute;left:-999px}.preskoci:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
 
 .vrh{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding:12px var(--rub);font:500 17px/1.3 var(--sluzba)}
-.vrh .znak{display:flex;align-items:center;gap:12px;font:800 26px/1 var(--tekst);color:var(--veza);text-decoration:none}
+.vrh .znak{display:flex;align-items:center;gap:14px;font:600 24px/1 var(--tekst);letter-spacing:.14em;text-transform:uppercase;color:var(--dubok);text-decoration:none}
 .vrh nav{display:flex;flex-wrap:wrap;gap:0 22px;flex:1}
 .vrh nav a{color:var(--tinta);text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
 .vrh nav a:hover,.vrh nav a[aria-current]{border-color:var(--cinober)}
@@ -140,7 +140,7 @@ pre{overflow-x:auto;background:var(--malter);padding:16px;font-size:15px;line-he
 .podaci{background:var(--malter);border-top:4px solid var(--cinober);padding:20px var(--rub) 12px}.podaci dl{display:flex;flex-wrap:wrap;gap:0 32px}
 .tekst{max-width:703px;margin:auto;padding-inline:var(--rub);box-sizing:content-box}}
 @media(max-width:600px){
-body{font-size:18px}.vrh{gap:2px 8px}.vrh .znak{flex:1;font-size:22px;gap:8px}.vrh .znak img{width:32px;height:32px}.jezik,#pismo{font-size:15px}#pismo{padding:0 9px}#tema{margin:0 -8px}#pismo{order:1}.vrh nav{order:2;flex:0 0 100%;gap:0 18px;flex-wrap:wrap}.vrh nav a{padding:6px 0}.vrh nav a{flex:none}
+body{font-size:18px}.vrh{gap:2px 8px}.vrh .znak{flex:1;font-size:15px;gap:8px;letter-spacing:.03em;margin-right:10px}.vrh .znak img{width:43px;height:30px}.jezik,#pismo{font-size:15px}#pismo{padding:0 9px}#tema{margin:0 -8px}#pismo{order:1}.vrh nav{order:2;flex:0 0 100%;gap:0 18px;flex-wrap:wrap}.vrh nav a{padding:6px 0}.vrh nav a{flex:none}
 .put{grid-template-columns:1fr}.put li{padding:10px 14px}.put li:nth-child(3){border-left:0;border-top:4px solid var(--cinober)}
 .prag{height:380px}.prag .rijec{margin-top:-.3em}.medja button{top:68%}.sloj p{width:38vw;font-size:15px}.cetiri{grid-template-columns:1fr 1fr;gap:10px 0;font-size:15px;letter-spacing:.04em}.medja button{display:none}
 .krst{grid-template-columns:1fr;background:none}
