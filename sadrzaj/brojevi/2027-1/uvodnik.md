@@ -17,7 +17,7 @@ Sveti Grigorije Niski od iste riječi pravi dramu. Duša je za njega na međi dv
 
 Ovaj časopis uzima ime odatle iz dva razloga.
 
-Prvi je njegov predmet. O čovjeku danas odvojeno govore ljudi koji se rijetko čitaju. Psiholog opisuje zašto namjera ne postaje postupak. Antropolog pokazuje koliko je onoga što zovemo „svojim“ u nas upisala zajednica. Filozof pita ko je uopšte onaj koji hoće. Teolog zna da volja može biti ranjena i iscijeljena. Govore o istom čovjeku, ali svako svojim jezikom, i svako pomalo uvjeren da je njegov jezik dovoljan.
+Prvi je njegov predmet. O čovjeku danas odvojeno govore ljudi koji se rijetko čitaju. Psiholog opisuje zašto namjera ne postaje postupak. Antropolog pokazuje koliko je onoga što zovemo „svojim“ u nas upisala zajednica. Filosof pita ko je uopšte onaj koji hoće. Teolog zna da volja može biti ranjena i iscijeljena. Govore o istom čovjeku, ali svako svojim jezikom, i svako pomalo uvjeren da je njegov jezik dovoljan.
 
 Drugi razlog je način rada. Granica nije mjesto gdje se razlike brišu. Ko živi na granici, mora da zna oba jezika, i to dobro. Zato ovdje ne tražimo tekstove koji će psihologiju preobući u mantiju, niti one koji će podvig svesti na tehniku za smanjenje stresa. Tražimo tekstove u kojima se jedna disciplina izloži pitanju druge, i u kojima oba stručnjaka mogu da prepoznaju svoju oblast.
 

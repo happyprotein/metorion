@@ -103,4 +103,4 @@ Ipak, moje umjetničko biće vjeruje u novu renesansu. Vjeruje da se čovjek mo�
 
 [^8]: Prometej je, kažnjen zato što je ljudima donio vatru, okovan za stub (Hesiod, *Teogonija* 521–616), odnosno za stijenu na kraju svijeta (*Okovani Prometej*, tragedija koja se pripisuje Eshilu).
 
-[^9]: Fenomenološka filozofija razlikuje uživljavanje, kojim doživljaj drugoga zahvatamo kao njegov, od saosjećanja i drugih oblika simpatije [@stein1917; @scheler1923].
+[^9]: Fenomenološka filosofija razlikuje uživljavanje, kojim doživljaj drugoga zahvatamo kao njegov, od saosjećanja i drugih oblika simpatije [@stein1917; @scheler1923].

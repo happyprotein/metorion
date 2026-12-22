@@ -5,7 +5,7 @@ opis: "Poziv za radove za prvi broj časopisa Methorion."
 
 **Poziv za radove za prvi broj. Tekstove primamo do {{rok}}**
 
-Čovjek odluči, pa ne učini. Ili učini ono što je odlučio da neće. O tom raskoraku psihologija govori kao o navici i samoregulaciji, antropologija kao o onome što je zajednica upisala u tijelo, filozofija kao o slabosti volje, a asketska teologija kao o bolesti koja se liječi podvigom i blagodaću.
+Čovjek odluči, pa ne učini. Ili učini ono što je odlučio da neće. O tom raskoraku psihologija govori kao o navici i samoregulaciji, antropologija kao o onome što je zajednica upisala u tijelo, filosofija kao o slabosti volje, a asketska teologija kao o bolesti koja se liječi podvigom i blagodaću.
 
 Pozivamo autore da o volji pišu tako da njihov tekst može pročitati i neko iz susjedne discipline.
 
@@ -17,7 +17,7 @@ Pozivamo autore da o volji pišu tako da njihov tekst može pročitati i neko iz
 - depresija, zavisnost i gubitak volje
 - post, poslušanje i pravilo kao oblikovanje tijela
 - sloboda i milost u istočnoj i zapadnoj tradiciji
-- slabost volje u savremenoj filozofiji djelovanja
+- slabost volje u savremenoj filosofiji djelovanja
 - šta neuronauka može, a šta ne može da kaže o odluci
 
 ## Šta primamo

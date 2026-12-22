@@ -4,7 +4,7 @@ opis: "Methorion: predmet, naučni značaj, pristup i uslovi objavljivanja."
 bibliography: o-casopisu.bib
 ---
 
-Methorion je recenzirani časopis otvorenog pristupa za teologiju, psihologiju, antropologiju i filozofiju. Njegov predmet je čovjek: kako se oblikuje, zbog čega se lomi i na koji način se mijenja i iscjeljuje. Časopis okuplja istraživače koji to pitanje proučavaju različitim metodama i omogućava im da svoje nalaze provjere u susretu sa drugim disciplinama.
+Methorion je recenzirani časopis otvorenog pristupa za teologiju, psihologiju, antropologiju i filosofiju. Njegov predmet je čovjek: kako se oblikuje, zbog čega se lomi i na koji način se mijenja i iscjeljuje. Časopis okuplja istraživače koji to pitanje proučavaju različitim metodama i omogućava im da svoje nalaze provjere u susretu sa drugim disciplinama.
 
 ## Ime i polazište
 
@@ -14,13 +14,13 @@ Iz tog nasljeđa časopis preuzima i ime i metodološko načelo. Granica ne bri�
 
 ## Značaj časopisa
 
-Savremeno znanje o čovjeku veoma je razvijeno, ali i duboko podijeljeno. Psihologija ispituje procese i ponašanje, antropologija zajednicu i običaj, filozofija pojmove i njihovo opravdanje, a teologija smisao i krajnju svrhu ljudskog života. Svaka od njih razvila je svoj jezik, svoja mjerila dokaza i svoje časopise. Cijena te specijalizacije je to što isti fenomen, na primjer volja, patnja, navika ili zajednica, ostaje opisan više puta, a rijetko sagledan kao cjelina.
+Savremeno znanje o čovjeku veoma je razvijeno, ali i duboko podijeljeno. Psihologija ispituje procese i ponašanje, antropologija zajednicu i običaj, filosofija pojmove i njihovo opravdanje, a teologija smisao i krajnju svrhu ljudskog života. Svaka od njih razvila je svoj jezik, svoja mjerila dokaza i svoje časopise. Cijena te specijalizacije je to što isti fenomen, na primjer volja, patnja, navika ili zajednica, ostaje opisan više puta, a rijetko sagledan kao cjelina.
 
 Značaj Methoriona vidimo u četiri zadatka:
 
 1. **Povezivanje znanja.** Časopis otvara prostor za radove koji prelaze granice jedne discipline, a često teško nalaze mjesto u usko specijalizovanim časopisima.
 2. **Pojmovna jasnoća.** Pojmovi kao što su volja, ličnost, strast ili iscjeljenje imaju različito značenje u različitim tradicijama. Tražimo da se te razlike ispitaju, a ne da se prećute.
-3. **Patristička misao kao sagovornik.** Otačko nasljeđe proučavamo istorijski i filološki odgovorno, ali i kao izvor pitanja koja su važna za današnju psihologiju, antropologiju i filozofiju.
+3. **Patristička misao kao sagovornik.** Otačko nasljeđe proučavamo istorijski i filološki odgovorno, ali i kao izvor pitanja koja su važna za današnju psihologiju, antropologiju i filosofiju.
 4. **Regionalni i međunarodni dijalog.** Objavljivanjem na jezicima regiona i na engleskom, rezultate domaćih istraživača činimo dostupnim međunarodnoj javnosti, a međunarodne rasprave domaćim čitaocima.
 
 ## Naučni pristup
@@ -30,9 +30,9 @@ Methorion ne zastupa jednu školu. Od autora očekujemo da jasno navedu metod ko
 Posebno podstičemo:
 
 - teorijske i pojmovne radove o čovjeku, ličnosti, volji, tijelu i zajednici
-- istorijska i filološka istraživanja patrističkih i filozofskih izvora
+- istorijska i filološka istraživanja patrističkih i filosofskih izvora
 - empirijska istraživanja u psihologiji i antropologiji koja su otvorena za šira pitanja
-- radove koji neuronauku i kliničku praksu dovode u razgovor sa filozofijom i teologijom
+- radove koji neuronauku i kliničku praksu dovode u razgovor sa filosofijom i teologijom
 
 ## Šta objavljujemo
 

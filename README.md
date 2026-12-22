@@ -1,6 +1,6 @@
 # Methorion
 
-Časopis za teologiju, psihologiju, antropologiju i filozofiju.
+Časopis za teologiju, psihologiju, antropologiju i filosofiju.
 
 Tekstovi se pišu u Markdownu. Na svaku izmjenu GitHub sam izgradi sajt i PDF svakog objavljenog teksta. Na računaru ne treba ništa instalirati.
 
