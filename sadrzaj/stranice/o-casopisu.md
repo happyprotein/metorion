@@ -4,6 +4,8 @@ opis: "Methorion: predmet, naučni značaj, pristup i uslovi objavljivanja."
 bibliography: o-casopisu.bib
 ---
 
+<p class="logo-o"><img src="/logo-puni.svg" alt="Methorion, časopis za teologiju, psihologiju, antropologiju i filosofiju" width="420" height="358"></p>
+
 Methorion je recenzirani časopis otvorenog pristupa za teologiju, psihologiju, antropologiju i filosofiju. Njegov predmet je čovjek: kako se oblikuje, zbog čega se lomi i na koji način se mijenja i iscjeljuje. Časopis okuplja istraživače koji to pitanje proučavaju različitim metodama i omogućava im da svoje nalaze provjere u susretu sa drugim disciplinama.
 
 ## Ime i polazište

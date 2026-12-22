@@ -339,7 +339,7 @@ def main():
     if IZLAZ.exists():
         shutil.rmtree(IZLAZ)
     IZLAZ.mkdir()
-    for f in ("stil.css", "skripta.js", "ikona.svg", "znak.svg", "znak-lice.svg", "dijeljenje.png"):
+    for f in ("stil.css", "skripta.js", "ikona.svg", "znak.svg", "logo-puni.svg", "logo-puni-en.svg", "logo-puni-bijeli.svg", "logo-puni-bijeli-en.svg", "znak-lice.svg", "dijeljenje.png"):
         shutil.copy(SABLON / f, IZLAZ / f)
     (IZLAZ / ".nojekyll").touch()
 

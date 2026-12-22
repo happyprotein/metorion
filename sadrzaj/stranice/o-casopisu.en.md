@@ -3,6 +3,8 @@ title: "About the journal"
 opis: "Methorion: subject, scholarly significance, approach and terms of publication."
 ---
 
+<p class="logo-o"><img src="/logo-puni-en.svg" alt="Methorion, a journal of theology, psychology, anthropology and philosophy" width="420" height="358"></p>
+
 Methorion is a peer-reviewed, open access journal of theology, psychology, anthropology and philosophy. Its subject is the human being: how a person is formed, why a person breaks, and in what way a person changes and heals. The journal brings together researchers who study that question by different methods, and lets them test their findings in an encounter with other disciplines.
 
 ## Name and starting point

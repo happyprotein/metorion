@@ -128,7 +128,7 @@ pre{overflow-x:auto;background:var(--malter);padding:16px;font-size:15px;line-he
 .vrh .znak img{flex:none}
 .stampa{display:none}
 .dno{display:grid;grid-template-columns:1.2fr 1.6fr 1fr;gap:24px 48px;background:var(--dubok);color:#fff;padding:48px var(--rub);font:400 17px/1.5 var(--sluzba)}
-.dno p{margin:0}.dno a{color:#fff}.dno .znak{font:800 32px/1.2 var(--tekst)}
+.dno p{margin:0}.logo-dno{display:block;width:290px;max-width:100%;height:auto;margin:-10px 0 0 -26px}.logo-o{margin:8px 0 40px}.logo-o img{display:block;width:min(400px,86%);height:auto;margin:0 auto}.dno a{color:#fff}.dno .znak{font:800 32px/1.2 var(--tekst)}
 
 @media(max-width:860px){
 .poziv,.novo,.dno,.uz-naslovnicu{grid-template-columns:minmax(0,1fr)}
