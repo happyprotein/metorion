@@ -110,7 +110,7 @@ h2[id],h3[id]{scroll-margin-top:64px}
 .put li{margin:0!important;padding:14px 8px 14px 10px;background:var(--malter)}
 .put b{display:block;font:500 17px/1.25 var(--tekst);color:var(--veza);hyphens:none}
 .put li:nth-child(n+3){background:var(--azurit);color:#fff}.put li:nth-child(n+3) b{color:#fff}.put li:nth-child(3){border-left:4px solid var(--cinober)}
-figure{margin:2.2em 0}figcaption{font:400 16px/1.4 var(--sluzba);color:var(--siva);margin-top:10px}
+figure{margin:2.2em 0}figure img[style]{width:100%;height:auto}figcaption{font:400 16px/1.4 var(--sluzba);color:var(--siva);margin-top:10px}
 .sazetak{font:400 18px/1.5 var(--sluzba);border-bottom:1px solid var(--crta);margin-bottom:24px;padding-bottom:8px}
 .sazetak h2{font:700 20px/1.2 var(--sluzba);margin:0 0 .4em}
 blockquote{margin:1.6em 0;padding:0 0 0 1.4em;border-left:4px solid var(--azurit);font-style:italic}
@@ -159,3 +159,5 @@ body{font-size:11.5pt;line-height:1.45}.clanak{display:block;padding:0}.polje-l,
 h2,h3{break-after:avoid}.csl-entry,blockquote,tr{break-inside:avoid}p{orphans:3;widows:3}
 .podaci dl{display:flex;gap:0 2em}.sazetak,.footnotes,.citiranje,table,.podaci,.autori span{font-size:10pt}
 .sazetak h2{font-size:11pt}.citiranje h2{font-size:11pt}a{color:inherit}.tekst p{text-align:justify}}
+@media screen{[data-tema=noc] .vrh .znak{color:#fff}[data-tema=noc] .vrh .znak img{content:url(znak-bijeli.svg)}
+[data-tema=noc] .logo-o img{content:url(logo-puni-bijeli.svg)}[data-tema=noc][lang=en] .logo-o img{content:url(logo-puni-bijeli-en.svg)}}
