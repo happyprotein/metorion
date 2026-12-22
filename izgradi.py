@@ -329,7 +329,7 @@ def gradi(za_pdf):
     p = natpisi((SABLON / "naslovna.html").read_text(encoding="utf-8"))
     for k, v in {"P": P[J], "BROJ": e(b["title"]), "TEMA": e(b.get("tema")), "STANJE": e(b.get("stanje")),
                  "NASLOVNICA": naslovnica(b), "ROK": e(rok()), "BROJ_URL": b["url"],
-                 "TEKSTOVI": "".join(stavka(t) for t in b["tekstovi"][:4])}.items():
+                 "TEKSTOVI": "".join(stavka(t) for t in [t for t in b["tekstovi"] if not t["nacrt"]][:4])}.items():
         p = p.replace("{{" + k + "}}", v)
     stranica(P[J] + "index.html", CFG["naziv"], p, klasa="str-naslovna")
     return brojevi
