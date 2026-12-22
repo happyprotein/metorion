@@ -98,8 +98,8 @@ h2[id],h3[id]{scroll-margin-top:64px}
 .zaglavlje{grid-area:1/2/2/3;color:#fff;padding:clamp(48px,7vw,104px) 0 clamp(36px,4vw,56px);align-self:end}
 .zaglavlje .podnaslov{color:#fff;margin:.5em 0 0}
 .autori{margin-top:2em;line-height:1.4}.autori p{margin:0 0 .5em}.autori a{color:#fff}.autori span{display:block;font:400 17px/1.4 var(--sluzba)}
-.podaci{grid-area:1/5/2/6;align-self:end;padding-bottom:clamp(36px,4vw,56px);font:400 16px/1.35 var(--sluzba)}
-.podaci dl{margin:0}.podaci dt{color:var(--siva)}.podaci dd{margin:0 0 12px;font-weight:700;overflow-wrap:anywhere}.podaci p{margin:8px 0 0}
+.podaci{grid-area:1/5/2/7;align-self:end;padding:clamp(32px,4vw,56px) var(--rub) clamp(36px,4vw,56px) 0;max-width:calc(250px + 6vw);font:400 16px/1.35 var(--sluzba)}
+.podaci dl{margin:0;display:grid;grid-template-columns:auto auto;gap:0 24px;justify-content:start}.podaci dl>div:nth-child(n+5){grid-column:1/-1}.podaci dt{color:var(--siva)}.podaci dd{margin:0 0 12px;font-weight:700;overflow-wrap:anywhere}.podaci p{margin:8px 0 0}
 .tekst{grid-area:2/2/3/3;hyphens:auto;overflow-wrap:break-word;padding:clamp(32px,4vw,56px) 0 96px}
 .tekst>h2:first-child,.tekst>.sazetak:first-child h2{margin-top:0}
 .biljeska{float:right;clear:right;width:250px;margin:.3em -338px 1em 0;font:400 16px/1.4 var(--sluzba);color:var(--siva);hyphens:none;text-align:left}
@@ -137,7 +137,7 @@ pre{overflow-x:auto;background:var(--malter);padding:16px;font-size:15px;line-he
 @media(max-width:1140px){
 .clanak{display:block}.polje-l,.polje-d,.linija,.biljeska,.sadrzaj-rada{display:none}
 .zaglavlje{background:var(--azurit);padding-inline:var(--rub)}
-.podaci{background:var(--malter);border-top:4px solid var(--cinober);padding:20px var(--rub) 12px}.podaci dl{display:flex;flex-wrap:wrap;gap:0 32px}
+.podaci{background:var(--malter);border-top:4px solid var(--cinober);padding:20px var(--rub) 12px;max-width:none}.podaci dl{display:flex;flex-wrap:wrap;gap:0 32px}
 .tekst{max-width:703px;margin:auto;padding-inline:var(--rub);box-sizing:content-box}}
 @media(max-width:600px){
 body{font-size:18px}.vrh{gap:2px 8px}.vrh .znak{flex:1;font-size:15px;gap:8px;letter-spacing:.03em;margin-right:10px}.vrh .znak img{width:43px;height:30px}.jezik,#pismo{font-size:15px}#pismo{padding:0 9px}#tema{margin:0 -8px}#pismo{order:1}.vrh nav{order:2;flex:0 0 100%;gap:0 18px;flex-wrap:wrap}.vrh nav a{padding:6px 0}.vrh nav a{flex:none}
