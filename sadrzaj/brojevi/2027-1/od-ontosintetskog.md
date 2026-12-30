@@ -361,7 +361,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^1]: [Daniel M. Wegner]{.lat}, „[Ironic Processes of Mental Control]{.lat}“, *[Psychological Review]{.lat}* 101, br. 1 (1994).
 
-[^2]: *Sintenzitet* --- autorski pojam, izveden od riječi sinteza i intenzitet. Označava način i stepen sabranosti čovjekovog bića i njegovih odnosa oko središta koje ga određuje: sinteza imenuje kako su čovjekove moći i odnosi sjedinjeni, a intenzitet koliko snažno čovjek to jedinstvo živi. Strukturni vid odnosi se na jedinstvo čovjekovih moći, a relacioni na njegov odnos s Bogom, drugim ljudima i svijetom. Ovaj i ostali autorski pojmovi rada navode se prema: Mladen Cimeša, *Pojmovnik* (radna verzija, neobjavljen rukopis).
+[^2]: *Sintenzitet*: autorski pojam, izveden od riječi sinteza i intenzitet. Označava način i stepen sabranosti čovjekovog bića i njegovih odnosa oko središta koje ga određuje: sinteza imenuje kako su čovjekove moći i odnosi sjedinjeni, a intenzitet koliko snažno čovjek to jedinstvo živi. Strukturni vid odnosi se na jedinstvo čovjekovih moći, a relacioni na njegov odnos s Bogom, drugim ljudima i svijetom. Ovaj i ostali autorski pojmovi rada navode se prema: Mladen Cimeša, *Pojmovnik* (radna verzija, neobjavljen rukopis).
 
 [^3]: Homer, *Odiseja* 12.158--200.
 
@@ -377,11 +377,11 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^9]: [Wegner]{.lat}, „[Ironic Processes of Mental Control]{.lat}“.
 
-[^10]: *Resintenzifikacija* --- autorski pojam. Označava obnovu i produbljivanje sintenziteta, i sinteze i intenziteta. Obuhvata povratak istinskom središtu, koji predanje zove pokajanjem, ali nije samo povratak izgubljenom, jer čovjek u njoj može postati više nego što je bio. Ne poistovjećuje se s oboženjem ([θέωσις]{lang=grc}).
+[^10]: *Resintenzifikacija*: autorski pojam. Označava obnovu i produbljivanje sintenziteta, i sinteze i intenziteta. Obuhvata povratak istinskom središtu, koji predanje zove pokajanjem, ali nije samo povratak izgubljenom, jer čovjek u njoj može postati više nego što je bio. Ne poistovjećuje se s oboženjem ([θέωσις]{lang=grc}).
 
 [^11]: Platon, *Gozba* [206e--207c]{.lat}, u: *[Platonis Opera]{.lat}*, tom 2, ur. [John Burnet]{.lat} ([Oxford: Clarendon Press]{.lat}, 1910).
 
-[^12]: *[γένεσις]{lang=grc}* ([genesis]{.lat}) --- nastajanje, svijet rađanja i propadanja. Kod Plotina je to područje u koje duša silazi i u kojem njen [ἔρως]{lang=grc} od nebeskog ([οὐράνιος]{lang=grc}) postaje [πάνδημος]{lang=grc}, opšti i okrenut čulnom.
+[^12]: *[γένεσις]{lang=grc}* ([genesis]{.lat}): nastajanje, svijet rađanja i propadanja. Kod Plotina je to područje u koje duša silazi i u kojem njen [ἔρως]{lang=grc} od nebeskog ([οὐράνιος]{lang=grc}) postaje [πάνδημος]{lang=grc}, opšti i okrenut čulnom.
 
 [^13]: Plotin, *Eneade* 6.9.9, u: *[Plotini Enneades]{.lat}*, tom 1-2, ur. [Richard Volkmann]{.lat} ([Leipzig: Teubner]{.lat}, 1883-1884).
 
@@ -391,27 +391,27 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^16]: Nikola Kavasila, *O životu u Hristu* 6, [PG]{.lat} 150, [680A]{.lat}.
 
-[^17]: *Proces sintenzitetske dezintegracije* --- autorski pojam. Označava dinamiku u kojoj se postepeno narušava jedinstvo čovjekovih moći i slabi njegov odnos s Bogom i drugima. Ne odnosi se na razgradnju pojedinačne misli i nije naziv za psihičku bolest.
+[^17]: *Proces sintenzitetske dezintegracije*: autorski pojam. Označava dinamiku u kojoj se postepeno narušava jedinstvo čovjekovih moći i slabi njegov odnos s Bogom i drugima. Ne odnosi se na razgradnju pojedinačne misli i nije naziv za psihičku bolest.
 
 [^18]: Filon Aleksandrijski, *Alegorije zakona* 2.99.
 
-[^19]: *[λογισμός]{lang=grc}* ([logismos]{.lat}) --- rasuđivanje, proračun. Kod Filona označava razumsku procjenu kojom um savladava strast. U monaškoj književnosti ista riječ znači pomisao, najčešće onu koja napada um.
+[^19]: *[λογισμός]{lang=grc}* ([logismos]{.lat}): rasuđivanje, proračun. Kod Filona označava razumsku procjenu kojom um savladava strast. U monaškoj književnosti ista riječ znači pomisao, najčešće onu koja napada um.
 
 [^20]: Filon Aleksandrijski, *Alegorije zakona* 2.99.
 
-[^21]: *Ontosintet* --- autorski pojam. Označava stvaranjem dato jedinstvo čovjekovog bića, tjelesnog, duševnog i duhovnog, koje dolazi prije svake samosvijesti i izbora. Čovjek ga ne proizvodi, pa ni njegovo dostojanstvo ne zavisi od razvijene samosvijesti, zdravlja ili uspjeha.
+[^21]: *Ontosintet*: autorski pojam. Označava stvaranjem dato jedinstvo čovjekovog bića, tjelesnog, duševnog i duhovnog, koje dolazi prije svake samosvijesti i izbora. Čovjek ga ne proizvodi, pa ni njegovo dostojanstvo ne zavisi od razvijene samosvijesti, zdravlja ili uspjeha.
 
-[^22]: *Ontosintetsko Ja* --- autorski pojam. Označava čovjeka koji postaje svjestan datog jedinstva svog bića i kaže „ja“, a može ga živjeti kao svoj posjed ili kao dar. To je raskršće koje se ponavlja kroz cijeli život, a ne jednokratan izbor.
+[^22]: *Ontosintetsko Ja*: autorski pojam. Označava čovjeka koji postaje svjestan datog jedinstva svog bića i kaže „ja“, a može ga živjeti kao svoj posjed ili kao dar. To je raskršće koje se ponavlja kroz cijeli život, a ne jednokratan izbor.
 
-[^23]: *Evharistijsko Ja* --- autorski pojam. Označava način postojanja u kojem se čovjekova neponovljivost ne ukida, nego se Duhom Svetim preobražava u sjedinjenju sa Hristom. Ne odnosi se na psihološko stanje tokom pričešćivanja, nego na trajan način života čiji je izvor i mjera sveta Evharistija. Srodan izraz „[eucharistic self]{.lat}“ upotrebljava [David F. Ford]{.lat}, „[What Happens in the Eucharist]{.lat}?“, *[Scottish Journal of Theology]{.lat}* 48, br. 3 (1995): 359--381. Pojam treba razlikovati i od eklisijalne ipostasi Jovana Zizjulasa; to razgraničenje prelazi okvir ovog rada.
+[^23]: *Evharistijsko Ja*: autorski pojam. Označava način postojanja u kojem se čovjekova neponovljivost ne ukida, nego se Duhom Svetim preobražava u sjedinjenju sa Hristom. Ne odnosi se na psihološko stanje tokom pričešćivanja, nego na trajan način života čiji je izvor i mjera sveta Evharistija. Srodan izraz „[eucharistic self]{.lat}“ upotrebljava [David F. Ford]{.lat}, „[What Happens in the Eucharist]{.lat}?“, *[Scottish Journal of Theology]{.lat}* 48, br. 3 (1995): 359--381. Pojam treba razlikovati i od eklisijalne ipostasi Jovana Zizjulasa; to razgraničenje prelazi okvir ovog rada.
 
 [^24]: Filon Aleksandrijski, *Alegorije zakona* 3.190, u: *[The Works of Philo Judaeus, the Contemporary of Josephus]{.lat}*, tom 1, prev. [Charles Duke Yonge]{.lat} ([London: Henry G. Bohn]{.lat}, 1854).
 
-[^25]: *[ὁ ἀσκητὴς νοῦς]{lang=grc}* ([ho asketes nous]{.lat}) --- um koji se vježba, um-asketa. Kod Filona ga predstavlja Jakov: um koji napreduje vježbom i još nije dostigao savršenstvo.
+[^25]: *[ὁ ἀσκητὴς νοῦς]{lang=grc}* ([ho asketes nous]{.lat}): um koji se vježba, um-asketa. Kod Filona ga predstavlja Jakov: um koji napreduje vježbom i još nije dostigao savršenstvo.
 
-[^26]: *[κατὰ κράτος]{lang=grc}* ([kata kratos]{.lat}) --- silom, potpunom pobjedom. Izraz potiče iz vojnog rječnika; Filonov um-asketa takvu pobjedu očekuje samo dok je strast niska.
+[^26]: *[κατὰ κράτος]{lang=grc}* ([kata kratos]{.lat}): silom, potpunom pobjedom. Izraz potiče iz vojnog rječnika; Filonov um-asketa takvu pobjedu očekuje samo dok je strast niska.
 
-[^27]: *[ταπεινὸν τὸ πάθος]{lang=grc}* ([tapeinon to pathos]{.lat}) --- niska, ponizna strast. Filon je suprotstavlja uzdignutoj strasti ([μετέωρον]{lang=grc}), pred kojom se um povlači.
+[^27]: *[ταπεινὸν τὸ πάθος]{lang=grc}* ([tapeinon to pathos]{.lat}): niska, ponizna strast. Filon je suprotstavlja uzdignutoj strasti ([μετέωρον]{lang=grc}), pred kojom se um povlači.
 
 [^28]: Prevod: „uzdignutu, oholu i nabujalu“.
 
@@ -421,13 +421,13 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^31]: Isto, 3.8.1. Prevod: „postavljaju nam pitanja“. Subjekt su predstave ([φαντασίαι]{lang=grc}).
 
-[^32]: *[γυμνάζεσθαι]{lang=grc}* ([gymnazesthai]{.lat}) --- vježbati se. Epiktet atletski izraz prenosi na svakodnevno prosuđivanje predstava.
+[^32]: *[γυμνάζεσθαι]{lang=grc}* ([gymnazesthai]{.lat}): vježbati se. Epiktet atletski izraz prenosi na svakodnevno prosuđivanje predstava.
 
 [^33]: Plotin, *Eneade* 3.6.5.
 
 [^34]: Evagrije Pontijski, *Praktikos* 6. Prevod: „spada u ono što nije u našoj vlasti“.
 
-[^35]: *Sintenzitetska fragmentacija* --- autorski pojam. Označava stanje u kojem je čovjek izgubio sabranost oko istinskog središta, bilo da je rasut, bilo da je sabran oko lažnog središta. Ne poistovjećuje se sa psihičkom bolešću: psihička slomljenost ne znači gubitak istinskog središta, niti ga psihička stabilnost potvrđuje.
+[^35]: *Sintenzitetska fragmentacija*: autorski pojam. Označava stanje u kojem je čovjek izgubio sabranost oko istinskog središta, bilo da je rasut, bilo da je sabran oko lažnog središta. Ne poistovjećuje se sa psihičkom bolešću: psihička slomljenost ne znači gubitak istinskog središta, niti ga psihička stabilnost potvrđuje.
 
 [^36]: [Evagrius Ponticus]{.lat}, *[Evagrius of Pontus: The Greek Ascetic Corpus]{.lat}*, prev. [Robert E. Sinkewicz]{.lat} ([Oxford: Oxford University Press]{.lat}, 2003). Prevod: „um prepoznaje demona koji je pristupio“.
 
@@ -435,21 +435,21 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^38]: [Hayes, Strosahl, Wilson]{.lat}, *[Acceptance and Commitment Therapy]{.lat}*.
 
-[^39]: *[προσοχή]{lang=grc}* ([prosoche]{.lat}) --- pažnja, budnost nad sobom. Pojam je stoički, a u monaškoj tradiciji označava stalno praćenje pomisli prije nego što um s njima stupi u razgovor.
+[^39]: *[προσοχή]{lang=grc}* ([prosoche]{.lat}): pažnja, budnost nad sobom. Pojam je stoički, a u monaškoj tradiciji označava stalno praćenje pomisli prije nego što um s njima stupi u razgovor.
 
-[^40]: *[νῆψις]{lang=grc}* ([nepsis]{.lat}) --- trezvenost, budnost uma. U isihastičkoj tradiciji i kod filokalijskih otaca označava čuvanje uma od pomisli.
+[^40]: *[νῆψις]{lang=grc}* ([nepsis]{.lat}): trezvenost, budnost uma. U isihastičkoj tradiciji i kod filokalijskih otaca označava čuvanje uma od pomisli.
 
 [^41]: Plotin, *Eneade* 3.6.5.
 
 [^42]: Isto, 6.9.9.
 
-[^43]: *[φαντασία]{lang=grc}* ([phantasia]{.lat}) --- predstava, utisak. Kod stoika je to utisak u duši na koji um odgovara pristankom ([συγκατάθεσις]{lang=grc}) ili ga uskraćuje.
+[^43]: *[φαντασία]{lang=grc}* ([phantasia]{.lat}): predstava, utisak. Kod stoika je to utisak u duši na koji um odgovara pristankom ([συγκατάθεσις]{lang=grc}) ili ga uskraćuje.
 
-[^44]: *[συγκατάθεσις]{lang=grc}* ([synkatathesis]{.lat}) --- pristanak. Kod stoika je to čin kojim um prihvata predstavu; u asketskom opisu pomisli označava trenutak kad volja pristaje na pomisao.
+[^44]: *[συγκατάθεσις]{lang=grc}* ([synkatathesis]{.lat}): pristanak. Kod stoika je to čin kojim um prihvata predstavu; u asketskom opisu pomisli označava trenutak kad volja pristaje na pomisao.
 
 [^45]: Jovan Lestvičnik, *Lestvica* 15. Prevod: „razgovarati s onim što se pojavilo“; „s uživanjem spojeno priklanjanje duše“.
 
-[^46]: *[ἀπάθεια]{lang=grc}* ([apatheia]{.lat}) --- bestrašće. Kod stoika je to sloboda mudraca od strasti; u asketskoj tradiciji plod očišćenja koji otvara put ljubavi.
+[^46]: *[ἀπάθεια]{lang=grc}* ([apatheia]{.lat}): bestrašće. Kod stoika je to sloboda mudraca od strasti; u asketskoj tradiciji plod očišćenja koji otvara put ljubavi.
 
 [^47]: Kliment Aleksandrijski, *Stromata* 6.9.71, u: *[Clemens Alexandrinus Stromata]{.lat}*, tom 2-3, ur. [Otto Stählin]{.lat} ([Leipzig: Hinrichs]{.lat}, 1906-1909).
 
@@ -459,17 +459,17 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^50]: Prevod: „pošto su gnjev, strah i želju pomoću Gospodnjeg učenja savladali s dubljom spoznajom“.
 
-[^51]: *[θάρσος]{lang=grc}* ([tharsos]{.lat}) --- smjelost, pouzdanje. Kliment je ubraja među pokrete koji se samo čine dobrima.
+[^51]: *[θάρσος]{lang=grc}* ([tharsos]{.lat}): smjelost, pouzdanje. Kliment je ubraja među pokrete koji se samo čine dobrima.
 
 [^52]: Prevod: „kao što su smjelost, revnost, radost i vedrina“.
 
 [^53]: Kliment Aleksandrijski, *Stromata* 6.9.71. Prevod: „u postojanom stanju uma“.
 
-[^54]: *[τὰ δοκοῦντα ἀγαθά]{lang=grc}* ([ta dokounta agatha]{.lat}) --- ono što se čini dobrim. Kliment tako naziva afektivne pokrete poput smjelosti i radosti, koje savršeni gnostik ne prihvata.
+[^54]: *[τὰ δοκοῦντα ἀγαθά]{lang=grc}* ([ta dokounta agatha]{.lat}): ono što se čini dobrim. Kliment tako naziva afektivne pokrete poput smjelosti i radosti, koje savršeni gnostik ne prihvata.
 
-[^55]: *[παθητικὰ κινήματα]{lang=grc}* ([pathetika kinemata]{.lat}) --- strasni pokreti duše. Kod Klimenta obuhvataju i one koji izgledaju kao dobri.
+[^55]: *[παθητικὰ κινήματα]{lang=grc}* ([pathetika kinemata]{.lat}): strasni pokreti duše. Kod Klimenta obuhvataju i one koji izgledaju kao dobri.
 
-[^56]: *[ἕξις ἀσκήσεως]{lang=grc}* ([hexis askeseos]{.lat}) --- postojano stanje stečeno vježbom. Na njemu, prema Klimentu, počiva nepromjenljivost apostola.
+[^56]: *[ἕξις ἀσκήσεως]{lang=grc}* ([hexis askeseos]{.lat}): postojano stanje stečeno vježbom. Na njemu, prema Klimentu, počiva nepromjenljivost apostola.
 
 [^57]: Kliment Aleksandrijski, *Stromata* 6.9.71. Prevod: „barem poslije Gospodnjeg vaskrsenja“.
 
@@ -481,7 +481,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^61]: Isto, 6.9.73. Prevod: „jer ljubav više nije žudnja onoga koji ljubi, nego privržena prisnost“.
 
-[^62]: *[ἐκκοπή]{lang=grc}* ([ekkope]{.lat}) --- odsijecanje, iskorjenjivanje. Kod Klimenta označava potpuno uklanjanje želje ([ἐπιθυμία]{lang=grc}).
+[^62]: *[ἐκκοπή]{lang=grc}* ([ekkope]{.lat}): odsijecanje, iskorjenjivanje. Kod Klimenta označava potpuno uklanjanje želje ([ἐπιθυμία]{lang=grc}).
 
 [^63]: Jovan Lestvičnik, *Lestvica* 26.51. Prevod: „prezreti ih i ostaviti iza sebe“.
 
@@ -497,31 +497,31 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^69]: Platon, *Fedar* [265a--265d]{.lat}, u: *[Platonis Opera]{.lat}*, tom 2, ur. [John Burnet]{.lat} ([Oxford: Clarendon Press]{.lat}, 1910).
 
-[^70]: *[ἐξ ἀνάγκης]{lang=grc}* ([ex anankes]{.lat}) --- nužno, po nuždi. Prema Plotinu duša nužno ljubi Boga zato što potiče od njega, a razlikuje se od njega.
+[^70]: *[ἐξ ἀνάγκης]{lang=grc}* ([ex anankes]{.lat}): nužno, po nuždi. Prema Plotinu duša nužno ljubi Boga zato što potiče od njega, a razlikuje se od njega.
 
-[^71]: *[κατὰ φύσιν ἔχουσα]{lang=grc}* ([kata physin echousa]{.lat}) --- koja je u skladu s prirodom, u svom prirodnom stanju. Odredba se odnosi na dušu ([ψυχή]{lang=grc}).
+[^71]: *[κατὰ φύσιν ἔχουσα]{lang=grc}* ([kata physin echousa]{.lat}): koja je u skladu s prirodom, u svom prirodnom stanju. Odredba se odnosi na dušu ([ψυχή]{lang=grc}).
 
 [^72]: Prevod: „Duša, dakle, kad je u skladu s prirodom, ljubi Boga i želi da se s njim sjedini.“
 
 [^73]: Plotin, *Eneade* 6.9.9.
 
-[^74]: *[θνητὸν ἔρωτα]{lang=grc}* ([thneton erota]{.lat}) --- smrtna ljubav (akuzativ). Plotin tako naziva ljubav za koju duša zamijeni prvobitnu kad siđe u svijet nastajanja.
+[^74]: *[θνητὸν ἔρωτα]{lang=grc}* ([thneton erota]{.lat}): smrtna ljubav (akuzativ). Plotin tako naziva ljubav za koju duša zamijeni prvobitnu kad siđe u svijet nastajanja.
 
 [^75]: Plotin, *Eneade* 6.9.9.
 
-[^76]: *[θεός]{lang=grc}* ([theos]{.lat}) --- Bog, božanstvo. U ovom Plotinovom poglavlju odnosi se na Jedno, odnosno Dobro.
+[^76]: *[θεός]{lang=grc}* ([theos]{.lat}): Bog, božanstvo. U ovom Plotinovom poglavlju odnosi se na Jedno, odnosno Dobro.
 
 [^77]: Platon, *Gozba* [206e--207c]{.lat}.
 
-[^78]: *[θυμός]{lang=grc}* ([thymos]{.lat}) --- srčanost, gnjev. U platonskoj podjeli to je srčani dio duše, između umnog i požudnog.
+[^78]: *[θυμός]{lang=grc}* ([thymos]{.lat}): srčanost, gnjev. U platonskoj podjeli to je srčani dio duše, između umnog i požudnog.
 
-[^79]: *[ἐπιθυμία]{lang=grc}* ([epithymia]{.lat}) --- žudnja, požuda. U platonskoj podjeli pripada požudnom dijelu duše.
+[^79]: *[ἐπιθυμία]{lang=grc}* ([epithymia]{.lat}): žudnja, požuda. U platonskoj podjeli pripada požudnom dijelu duše.
 
 [^80]: Aristotel, *Nikomahova etika* 3.12, [1119b10]{.lat}--15, u: *[Aristotelis Ethica Nicomachea]{.lat}*, ur. [Ingram Bywater]{.lat} ([Oxford: Clarendon Press]{.lat}, 1894).
 
 [^81]: Grigorije Palama, *U odbranu sveštenih tihovatelja* 2.2.19. Prevod: „premještanje s gorega na bolje“.
 
-[^82]: *[ἐπιθυμητικόν]{lang=grc}* ([epithymetikon]{.lat}) --- požudni dio duše, usmjeren na tjelesna dobra i prijatno.
+[^82]: *[ἐπιθυμητικόν]{lang=grc}* ([epithymetikon]{.lat}): požudni dio duše, usmjeren na tjelesna dobra i prijatno.
 
 [^83]: Plotin, *Eneade* 4.3.28.
 
@@ -529,31 +529,31 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^85]: [Herman A. Middleton]{.lat}, *[Precious Vessels of the Holy Spirit: The Lives and Counsels of Contemporary Elders of Greece]{.lat}* ([Etowah, NC: Protecting Veil]{.lat}, 2011), 170. Prevod s engleskog.
 
-[^86]: *[λογικόν]{lang=grc}* ([logikon]{.lat}) --- um, razumni dio duše. U platonskoj podjeli duše, koju preuzimaju hrišćanski pisci, to je moć rasuđivanja i spoznaje, različita od [θυμικόν]{lang=grc} i [ἐπιθυμητικόν]{lang=grc}; ovdje se ne shvata kao nadzornik, nego kao dio duše usmjeren ljubavlju.
+[^86]: *[λογικόν]{lang=grc}* ([logikon]{.lat}): um, razumni dio duše. U platonskoj podjeli duše, koju preuzimaju hrišćanski pisci, to je moć rasuđivanja i spoznaje, različita od [θυμικόν]{lang=grc} i [ἐπιθυμητικόν]{lang=grc}; ovdje se ne shvata kao nadzornik, nego kao dio duše usmjeren ljubavlju.
 
-[^87]: *[λογικόν, θυμικόν]{lang=grc}* ([logikon, thymikon]{.lat}) --- umni i srčani dio duše. Filon preuzima platonsku trodijelnu podjelu, u kojoj je treći dio požudni ([ἐπιθυμητικόν]{lang=grc}).
+[^87]: *[λογικόν, θυμικόν]{lang=grc}* ([logikon, thymikon]{.lat}): umni i srčani dio duše. Filon preuzima platonsku trodijelnu podjelu, u kojoj je treći dio požudni ([ἐπιθυμητικόν]{lang=grc}).
 
 [^88]: Filon Aleksandrijski, *Alegorije zakona* 1.70.
 
 [^89]: Maksim Ispovjednik, *Glave o ljubavi* 2.48. Prevod: „žudnja je prerasla u božanski eros“.
 
-[^90]: *[ἔρως]{lang=grc}* ([eros]{.lat}) --- ljubav kao čežnja. Kod Platona i Plotina pokreće dušu ka lijepom i Dobru; u hrišćanskoj tradiciji, naročito kod Dionisija Areopagita, postaje ime za božansku ljubav.
+[^90]: *[ἔρως]{lang=grc}* ([eros]{.lat}): ljubav kao čežnja. Kod Platona i Plotina pokreće dušu ka lijepom i Dobru; u hrišćanskoj tradiciji, naročito kod Dionisija Areopagita, postaje ime za božansku ljubav.
 
 [^91]: Platon, *Gozba* [206e--207c]{.lat}.
 
 [^92]: Isto, [200a--200c]{.lat}.
 
-[^93]: *[ἔνδεια]{lang=grc}* ([endeia]{.lat}) --- oskudica, nedostatak. Kod Platona i Plotina eros nastaje iz nedostatka i zato teži dobru koje nema.
+[^93]: *[ἔνδεια]{lang=grc}* ([endeia]{.lat}): oskudica, nedostatak. Kod Platona i Plotina eros nastaje iz nedostatka i zato teži dobru koje nema.
 
 [^94]: Plotin, *Eneade* 3.5.7.
 
-[^95]: *[ἐπέκτασις]{lang=grc}* ([epektasis]{.lat}) --- protezanje ka onome što je naprijed (up. Flp 3,13). Kod Grigorija Niskog označava beskrajno napredovanje duše ka Bogu, koji je neograničen.
+[^95]: *[ἐπέκτασις]{lang=grc}* ([epektasis]{.lat}): protezanje ka onome što je naprijed (up. Flp 3,13). Kod Grigorija Niskog označava beskrajno napredovanje duše ka Bogu, koji je neograničen.
 
 [^96]: Grigorije Niski, *O životu Mojsijevom* 2.239. Prevod: „nikada ne naći zasićenje žudnje“.
 
-[^97]: *Egzistitet* --- autorski pojam. Označava ontološku otvorenost ljudskog postojanja prema vječnosti, koja se ostvaruje u vremenu, a svoju punoću dobija u Carstvu Božijem. Kao data, ta otvorenost ne može se izgubiti; kao ostvarena, ona je plod slobode i blagodati.
+[^97]: *Egzistitet*: autorski pojam. Označava ontološku otvorenost ljudskog postojanja prema vječnosti, koja se ostvaruje u vremenu, a svoju punoću dobija u Carstvu Božijem. Kao data, ta otvorenost ne može se izgubiti; kao ostvarena, ona je plod slobode i blagodati.
 
-[^98]: *[αἴσθησις]{lang=grc}* ([aisthesis]{.lat}) --- osjećaj, opažanje. Kod Dijadoha Fotičkog označava duhovno osjećanje kojim se neposredno doživljava božanska blagodat.
+[^98]: *[αἴσθησις]{lang=grc}* ([aisthesis]{.lat}): osjećaj, opažanje. Kod Dijadoha Fotičkog označava duhovno osjećanje kojim se neposredno doživljava božanska blagodat.
 
 [^99]: Dijadoh Fotički, *Gnostičke glave* 14. Prevod: „Ko u osjećanju srca ljubi Boga, toga je Bog poznao“ (up. 1 Kor 8, 3).
 
@@ -565,7 +565,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^103]: Isto, 316, 319.
 
-[^104]: *[θέωσις]{lang=grc}* ([theosis]{.lat}) --- oboženje. U patrističkoj tradiciji označava zajedništvo čovjeka s Bogom po blagodati, a ne po prirodi.
+[^104]: *[θέωσις]{lang=grc}* ([theosis]{.lat}): oboženje. U patrističkoj tradiciji označava zajedništvo čovjeka s Bogom po blagodati, a ne po prirodi.
 
 [^105]: [Πορφύριος Καυσοκαλυβίτης]{lang=el}, *[Βίος και λόγοι]{lang=el}*, 319.
 
@@ -615,7 +615,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^128]: [Hayes, Strosahl, Wilson]{.lat}, *[Acceptance and Commitment Therapy]{.lat}*.
 
-[^129]: *[χρῆσις φαντασιῶν]{lang=grc}* ([chresis phantasion]{.lat}) --- upotreba predstava. Kod Epikteta je to jedino što je sasvim u našoj vlasti: predstave dolaze same, a od nas zavisi kako ćemo ih upotrijebiti.
+[^129]: *[χρῆσις φαντασιῶν]{lang=grc}* ([chresis phantasion]{.lat}): upotreba predstava. Kod Epikteta je to jedino što je sasvim u našoj vlasti: predstave dolaze same, a od nas zavisi kako ćemo ih upotrijebiti.
 
 [^130]: Prevod: „upotreba predstava kakva treba da bude“ (Epiktet, *Besjede* 1.20.15).
 
@@ -629,7 +629,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^135]: [Hayes, Strosahl, Wilson]{.lat}, *[Acceptance and Commitment Therapy]{.lat}*.
 
-[^136]: *Krstoliki sintenzitet* --- autorski pojam s uporištem u 2 Kor 12, 9. Označava sabranost oko Hrista koja opstaje i produbljuje se i onda kada su čovjekove psihičke ili tjelesne snage slomljene. Ne veliča patnju i ne zamjenjuje liječenje.
+[^136]: *Krstoliki sintenzitet*: autorski pojam s uporištem u 2 Kor 12, 9. Označava sabranost oko Hrista koja opstaje i produbljuje se i onda kada su čovjekove psihičke ili tjelesne snage slomljene. Ne veliča patnju i ne zamjenjuje liječenje.
 
 [^137]: [Hayes, Strosahl, Wilson]{.lat}, *[Acceptance and Commitment Therapy]{.lat}*.
 
@@ -643,7 +643,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^142]: Plotin, *Eneade* 1.6.8. Plotin junaka ne imenuje, ali se u njemu prepoznaje Narcis. U istom poglavlju Odiseja, koji bježi od Kirke i Kalipso, uzima kao sliku duše koja se vraća u otadžbinu.
 
-[^143]: *Ikona bez praobraza* --- autorski pojam. Označava način postojanja u kojem čovjek njeguje sliku o sebi kao da ona nema praobraz, iako njegova veza sa Hristom, po čijem je liku stvoren, ostaje neuništiva. Opisuje zaborav praobraza, a ne gubitak ikone Božije u čovjeku, i nije naziv za kliničku dijagnozu.
+[^143]: *Ikona bez praobraza*: autorski pojam. Označava način postojanja u kojem čovjek njeguje sliku o sebi kao da ona nema praobraz, iako njegova veza sa Hristom, po čijem je liku stvoren, ostaje neuništiva. Opisuje zaborav praobraza, a ne gubitak ikone Božije u čovjeku, i nije naziv za kliničku dijagnozu.
 
 [^144]: [Porphyrios]{.lat}, *[Wounded by Love]{.lat}*.
 
@@ -651,7 +651,7 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^146]: [Πορφύριος Καυσοκαλυβίτης]{lang=el}, *[Βίος και λόγοι]{lang=el}*, 201.
 
-[^147]: *[διάκρισις]{lang=grc}* ([diakrisis]{.lat}) --- razlučivanje (duhova). U asketsko-patrističkoj tradiciji istočnog hrišćanstva, posebno monaškoj, to je dar procjenjivanja porijekla i ploda unutrašnjih pokreta i misli; ovdje označava pastirsku, a ne kliničku procjenu.
+[^147]: *[διάκρισις]{lang=grc}* ([diakrisis]{.lat}): razlučivanje (duhova). U asketsko-patrističkoj tradiciji istočnog hrišćanstva, posebno monaškoj, to je dar procjenjivanja porijekla i ploda unutrašnjih pokreta i misli; ovdje označava pastirsku, a ne kliničku procjenu.
 
 [^148]: [Πορφύριος Καυσοκαλυβίτης]{lang=el}, *[Βίος και λόγοι]{lang=el}*, 210--211.
 
@@ -659,15 +659,15 @@ Cimeša, Mladen. *Pojmovnik: autorska filosofsko-antropološka i teološka termi
 
 [^150]: Isto, 325.
 
-[^151]: *Eklisijalno nemjesto* --- autorski pojam. Označava iskustvo u kojem je čovjek prisutan u crkvenom prostoru, a u njemu nije prepoznat, primljen ni sabran u zajednicu. Polazi od pojma nemjesta: [Marc Augé]{.lat}, *[Non-Places: Introduction to an Anthropology of Supermodernity]{.lat}* ([London: Verso]{.lat}, 1995). Odnosi se na način na koji konkretna zajednica živi, a ne na prirodu Crkve.
+[^151]: *Eklisijalno nemjesto*: autorski pojam. Označava iskustvo u kojem je čovjek prisutan u crkvenom prostoru, a u njemu nije prepoznat, primljen ni sabran u zajednicu. Polazi od pojma nemjesta: [Marc Augé]{.lat}, *[Non-Places: Introduction to an Anthropology of Supermodernity]{.lat}* ([London: Verso]{.lat}, 1995). Odnosi se na način na koji konkretna zajednica živi, a ne na prirodu Crkve.
 
 [^152]: Filon Aleksandrijski, *Alegorije zakona* 2.108. Prevod: „Suprotstavi, dakle, zmijoborni stav i do kraja izvedi ovu najljepšu borbu.“ Ključno je da Filon borbu protiv strasti ([ἀγών]{lang=grc}) određuje kao najljepši podvig i traži da se ona dovrši, pa se na nju može pozvati duhovnik koji strožu borbu propisuje i skrupuloznom vjerniku.
 
 [^153]: Filon Aleksandrijski, *Alegorije zakona* 3.131.
 
-[^154]: *[ἀγών]{lang=grc}* ([agon]{.lat}) --- borba, takmičenje, podvig. Kod Filona Aleksandrijskog označava duhovni i etički boj duše protiv strasti ([πάθη]{lang=grc}), preuzet iz atletske i vojne slike. Kasnija hrišćanska askeza je razvija kao podvig ([ἄσκησις]{lang=grc}), kao borbu za čistotu srca.
+[^154]: *[ἀγών]{lang=grc}* ([agon]{.lat}): borba, takmičenje, podvig. Kod Filona Aleksandrijskog označava duhovni i etički boj duše protiv strasti ([πάθη]{lang=grc}), preuzet iz atletske i vojne slike. Kasnija hrišćanska askeza je razvija kao podvig ([ἄσκησις]{lang=grc}), kao borbu za čistotu srca.
 
-[^155]: *[γνώμη]{lang=grc}* ([gnome]{.lat}) --- prosudba, sud; mišljenje. Kod Filona Aleksandrijskog označava odlučujuću procjenu duše, koja se u borbi (*[ἀγών]{lang=grc}*) suprotstavlja zadovoljstvu (*[ἡδονή]{lang=grc}*) i strastima (*[πάθη]{lang=grc}*). Blisko je stoičkom poimanju pristanka (*[συγκατάθεσις]{lang=grc}*), a razlikuje se od kasnije patrističke upotrebe.
+[^155]: *[γνώμη]{lang=grc}* ([gnome]{.lat}): prosudba, sud; mišljenje. Kod Filona Aleksandrijskog označava odlučujuću procjenu duše, koja se u borbi (*[ἀγών]{lang=grc}*) suprotstavlja zadovoljstvu (*[ἡδονή]{lang=grc}*) i strastima (*[πάθη]{lang=grc}*). Blisko je stoičkom poimanju pristanka (*[συγκατάθεσις]{lang=grc}*), a razlikuje se od kasnije patrističke upotrebe.
 
 [^156]: Filon Aleksandrijski, *Alegorije zakona* 3.190.
 
