@@ -4,7 +4,6 @@ podnaslov: "Antički eho, Sveti Porfirije Kavsokalivit i ACT o borbi s pomislima
 title-en: "From the Ontosynthetic I to the Eucharistic I: Ancient Echoes, Saint Porphyrios Kavsokalyvites and ACT on the Struggle with Thoughts"
 tip: studija
 redoslijed: 4
-stanje: "Nije recenzirana"
 datum: 2026-12-30
 autori:
   - ime: "Mladen Cimeša"
