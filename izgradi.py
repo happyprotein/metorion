@@ -38,9 +38,9 @@ def rok():
 
 
 e = lambda s: html.escape(str(s or ""), quote=True)
-RUBRIKE = {"uvodnik": "Uvodnik", "rad": "Recenzirani radovi", "esej": "Eseji",
+RUBRIKE = {"uvodnik": "Uvodnik", "rad": "Recenzirani radovi", "studija": "Studije", "esej": "Eseji",
            "razgovor": "Razgovori", "prikaz": "Prikazi knjiga"}
-VRSTA = {"uvodnik": "Uvodnik", "rad": "Recenzirani rad", "esej": "Esej",
+VRSTA = {"uvodnik": "Uvodnik", "rad": "Recenzirani rad", "studija": "Studija", "esej": "Esej",
          "razgovor": "Razgovor", "prikaz": "Prikaz knjige", "ogledni": "Ogledni rad"}
 MJESECI = "januara februara marta aprila maja juna jula avgusta septembra oktobra novembra decembra".split()
 

@@ -79,13 +79,17 @@
     new ResizeObserver(() => { centriraj(); idi(k, true); }).observe(prag.querySelector(".rijec"));
   } else self.primijeniPismo();
 }
-// 3. Klik na broj fusnote ističe bilješku na margini kad je ona vidljiva
+// 3. Klik na broj fusnote ističe bilješku na margini i dovodi je uz broj
 document.querySelectorAll(".footnote-ref").forEach(a => a.addEventListener("click", ev => {
   const b = a.nextElementSibling;
   if (!b?.offsetParent) return;
   ev.preventDefault();
-  document.querySelectorAll(".zove").forEach(z => z !== b && z.classList.remove("zove"));
-  b.classList.toggle("zove");
+  document.querySelectorAll(".zove").forEach(z => { if (z !== b) z.classList.remove("zove"); z.style.top = ""; });
+  // kad je napomena zbog gustine odmakla, otvorena se vraća uz svoj broj
+  if (b.classList.toggle("zove")) {
+    const pomak = b.getBoundingClientRect().top - a.getBoundingClientRect().top;
+    if (Math.abs(pomak) > 40) b.style.top = -Math.round(pomak) + "px";
+  }
 }));
 // 4. Noćno čitanje: uključuje čitalac, pamti se u njegovom pregledaču
 {

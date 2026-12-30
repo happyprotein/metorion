@@ -103,7 +103,7 @@ h2[id],h3[id]{scroll-margin-top:64px}
 .tekst{grid-area:2/2/3/3;hyphens:auto;overflow-wrap:break-word;padding:clamp(32px,4vw,56px) 0 96px}
 .tekst>h2:first-child,.tekst>.sazetak:first-child h2{margin-top:0}
 .biljeska{float:right;clear:right;width:250px;margin:.3em -338px 1em 0;font:400 16px/1.4 var(--sluzba);color:var(--siva);hyphens:none;text-align:left}
-.biljeska b{color:var(--cinober)}.biljeska.zove{color:var(--tinta);background:var(--malter);box-shadow:0 0 0 8px var(--malter)}
+.biljeska b{color:var(--cinober)}.biljeska.zove{position:relative;z-index:2;color:var(--tinta);background:var(--malter);box-shadow:0 0 0 8px var(--malter)}
 .footnote-ref{color:var(--cinober);font-weight:700}
 .napomena{background:var(--malter);padding:12px 16px;font:400 17px/1.4 var(--sluzba)}
 .put{list-style:none;counter-reset:k;margin:0;padding:0;display:grid;grid-template-columns:1fr 1.2fr 1.3fr 1.2fr .75fr .75fr;overflow-wrap:normal;font:400 15px/1.3 var(--sluzba)}
@@ -118,7 +118,7 @@ blockquote{margin:1.6em 0;padding:0 0 0 1.4em;border-left:4px solid var(--azurit
 sup{line-height:0}.footnote-ref{text-decoration:none;padding-left:.1em}
 .footnotes{font-size:17px;line-height:1.5}.footnotes hr{display:none}
 .footnotes::before{content:"";display:block;width:5em;border-top:2px solid var(--cinober);margin:56px 0 20px}
-.csl-entry{padding-left:1.6em;text-indent:-1.6em;margin-bottom:.5em}
+.bib p{padding-left:1.6em;text-indent:-1.6em;margin:0 0 .5em;overflow-wrap:anywhere}.csl-entry{padding-left:1.6em;text-indent:-1.6em;margin-bottom:.5em}
 table{border-collapse:collapse;width:100%;font:400 17px/1.4 var(--sluzba);margin:1.6em 0;font-variant-numeric:lining-nums tabular-nums}
 caption{text-align:left;padding-bottom:8px;font-weight:700}
 th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--crta)}th{border-bottom:2px solid var(--azurit)}
